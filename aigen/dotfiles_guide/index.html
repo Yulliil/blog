@@ -33,7 +33,7 @@
     
     
       
-        <title>Yulliil's Artix Linux 桌面配置食用指南 - 游离域/Yulliil Zone</title>
+        <title>Yulliil's Artix Rice — 食用指南 - 游离域/Yulliil Zone</title>
       
     
     
@@ -89,7 +89,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#yulliils-artix-linux" class="md-skip">
+        <a href="#yulliils-artix-rice" class="md-skip">
           跳转至
         </a>
       
@@ -122,7 +122,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Yulliil's Artix Linux 桌面配置食用指南
+              Yulliil's Artix Rice — 食用指南
             
           </span>
         </div>
@@ -872,22 +872,94 @@
     <ul class="md-nav__list" data-md-component="toc">
       
         <li class="md-nav__item">
-  <a href="#1" class="md-nav__link">
+  <a href="#0" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1. 整体架构概览
+        0 · 总览
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="1. 整体架构概览">
+    <nav class="md-nav" aria-label="0 · 总览">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        配色管线流程
+        配色管线覆盖范围
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        运行时产物路径
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1 · 依赖
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1 · 依赖">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        核心
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        工具
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        字体
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        主题
       
     </span>
   </a>
@@ -903,19 +975,19 @@
   <a href="#2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2. 依赖清单
+        2 · 安装
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="2. 依赖清单">
+    <nav class="md-nav" aria-label="2 · 安装">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
+  <a href="#21" class="md-nav__link">
     <span class="md-ellipsis">
       
-        核心依赖
+        2.1 克隆仓库
       
     </span>
   </a>
@@ -923,10 +995,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#_3" class="md-nav__link">
+  <a href="#22-dotfiles" class="md-nav__link">
     <span class="md-ellipsis">
       
-        音频栈
+        2.2 部署 dotfiles
       
     </span>
   </a>
@@ -934,10 +1006,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#_4" class="md-nav__link">
+  <a href="#23-gtk" class="md-nav__link">
     <span class="md-ellipsis">
       
-        外观依赖
+        2.3 安装 GTK 主题
       
     </span>
   </a>
@@ -945,10 +1017,21 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#_5" class="md-nav__link">
+  <a href="#24" class="md-nav__link">
     <span class="md-ellipsis">
       
-        可选依赖
+        2.4 安装图标主题
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#25-wallpapersh" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5 配置 wallpaper.sh
       
     </span>
   </a>
@@ -964,19 +1047,19 @@
   <a href="#3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3. 安装与部署
+        3 · 使用
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="3. 安装与部署">
+    <nav class="md-nav" aria-label="3 · 使用">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
   <a href="#31" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.1 克隆仓库
+        3.1 启动
       
     </span>
   </a>
@@ -984,10 +1067,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#32-dotfiles" class="md-nav__link">
+  <a href="#32" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.2 部署 Dotfiles
+        3.2 换壁纸
       
     </span>
   </a>
@@ -995,32 +1078,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#33-gtk" class="md-nav__link">
+  <a href="#33-wallpapersh" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3.3 安装 GTK 主题
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#34" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        3.4 初始化配色缓存
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#35-gtk" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        3.5 应用 GTK 主题
+        3.3 wallpaper.sh 工作流程
       
     </span>
   </a>
@@ -1033,22 +1094,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#4-wallpapersh" class="md-nav__link">
+  <a href="#4" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4. wallpaper.sh 壁纸与配色引擎
+        4 · 组件配置详解
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="4. wallpaper.sh 壁纸与配色引擎">
+    <nav class="md-nav" aria-label="4 · 组件配置详解">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#41" class="md-nav__link">
+  <a href="#41-swayfx" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.1 基本用法
+        4.1 SwayFX
       
     </span>
   </a>
@@ -1056,10 +1117,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#42" class="md-nav__link">
+  <a href="#42-waybar" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.2 深色 / 浅色模式
+        4.2 Waybar
       
     </span>
   </a>
@@ -1067,10 +1128,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#43-gtk" class="md-nav__link">
+  <a href="#43-gtk-materia-dark-trans-compact-wal" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.3 GTK 配色热重载机制
+        4.3 GTK 主题（Materia-dark-trans-compact-wal）
       
     </span>
   </a>
@@ -1078,10 +1139,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#44-matugen" class="md-nav__link">
+  <a href="#44-fluent-matugen" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.4 matugen 配色引擎
+        4.4 图标主题（Fluent-*-matugen）
       
     </span>
   </a>
@@ -1092,7 +1153,7 @@
   <a href="#45" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.5 模板变量体系
+        4.5 终端
       
     </span>
   </a>
@@ -1100,10 +1161,32 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#46-dotfiles" class="md-nav__link">
+  <a href="#46-rofi" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4.6 与 dotfiles 的集成
+        4.6 Rofi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#47-dunst" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.7 Dunst
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#48-swayimg" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8 swayimg
       
     </span>
   </a>
@@ -1116,751 +1199,35 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#5-gtk-materia-dark-trans-compact-wal" class="md-nav__link">
+  <a href="#5" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5. GTK 主题：Materia-dark-trans-compact-wal
+        5 · 已知硬编码
       
     </span>
   </a>
-  
-    <nav class="md-nav" aria-label="5. GTK 主题：Materia-dark-trans-compact-wal">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#51" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        5.1 主题特性
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#52" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        5.2 主题仓库结构
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#53-fallback" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        5.3 配色加载顺序与 Fallback
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#54" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        5.4 动态配色变量
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#55-backdrop" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        5.5 Backdrop 状态（失焦窗口响应）
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#56" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        5.6 应用适配
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#57-gtk-inspector" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        5.7 GTK Inspector 调试方法
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#6-swayfx" class="md-nav__link">
+  <a href="#6" class="md-nav__link">
     <span class="md-ellipsis">
       
-        6. SwayFX 窗口管理器配置
+        6 · 架构图
       
     </span>
   </a>
-  
-    <nav class="md-nav" aria-label="6. SwayFX 窗口管理器配置">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#61" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        6.1 基本设定
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#62-swayfx" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        6.2 SwayFX 视觉效果
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#63" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        6.3 自启动服务
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#64" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        6.4 窗口规则（部分）
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#7-alacritty-foot" class="md-nav__link">
+  <a href="#7-faq" class="md-nav__link">
     <span class="md-ellipsis">
       
-        7. 终端：Alacritty（默认）&amp; foot（备用）
+        7 · FAQ
       
     </span>
   </a>
-  
-    <nav class="md-nav" aria-label="7. 终端：Alacritty（默认）&amp; foot（备用）">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#71-alacritty" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        7.1 Alacritty 配置
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#72-foot" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        7.2 foot 配置（备用）
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#8-waybar" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        8. Waybar 状态栏
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="8. Waybar 状态栏">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#81" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        8.1 配置路径
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#82" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        8.2 模块布局
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#83" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        8.3 样式特性
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#9-rofi" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        9. Rofi 应用启动器
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="9. Rofi 应用启动器">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#91" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        9.1 启动方式
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#92" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        9.2 配色架构
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#93" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        9.3 样式细节
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#10-dunst" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        10. Dunst 通知守护进程
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="10. Dunst 通知守护进程">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#101" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        10.1 基本配置
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#102" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        10.2 动态配色
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#11-swayimg" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        11. swayimg 图片查看器
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="11. swayimg 图片查看器">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#111-lua" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        11.1 Lua 配置
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#112" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        11.2 快捷键
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#113-swayfx" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        11.3 SwayFX 集成
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#114" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        11.4 已知问题：浅色模式背景不透明
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#12" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        12. 电池监控与自动刷新率切换
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="12. 电池监控与自动刷新率切换">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#121-batterymonitorc" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        12.1 BatteryMonitorC
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#13-mpd" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        13. MPD 音乐子系统
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="13. MPD 音乐子系统">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#131" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        13.1 架构
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#132" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        13.2 使用
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#14" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        14. 其他组件
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="14. 其他组件">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#141-fish-shell" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        14.1 Fish Shell
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#15" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        15. 快捷键速查表
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="15. 快捷键速查表">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#_6" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        窗口管理
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#wasd" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        焦点与移动（WASD）
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#_7" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        工作区
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#_8" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        媒体与亮度
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#_9" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        截图
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#_10" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        配置编辑
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#16" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        16. 已弃用组件说明
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="16. 已弃用组件说明">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#wobwayland-overlay-bar" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        WOB（Wayland Overlay Bar）
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#evernight-gif" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        桌面宠物 &amp; Evernight GIF 特效
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#wofi" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        wofi
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#swaylock" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        swaylock
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#foot" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        foot（作为默认终端）
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#hyprland" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Hyprland 配置
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#thefuck" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        thefuck
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#17" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        17. 常见问题 / 需要手动修改的地方
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="17. 常见问题 / 需要手动修改的地方">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#171" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        17.1 视频壁纸显示器名称
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#172-colors-sway" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        17.2 colors-sway 中的硬编码壁纸路径
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#173" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        17.3 电池监控的硬件路径
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#174" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        17.4 刷新率切换
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#175-tmp-gtk" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        17.5 /tmp 下的 GTK 配色文件
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#176-swayimg" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        17.6 swayimg 浅色模式背景
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
@@ -1881,483 +1248,329 @@
                 
                   
 
-<h1 id="yulliils-artix-linux">Yulliil's Artix Linux 桌面配置食用指南<a class="headerlink" href="#yulliils-artix-linux" title="Permanent link">&para;</a></h1>
+<h1 id="yulliils-artix-rice">Yulliil's Artix Rice — 食用指南<a class="headerlink" href="#yulliils-artix-rice" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><strong>系统环境：</strong> Artix Linux (s6 init) + SwayFX (Wayland)</p>
-<p><strong>仓库地址：</strong>
-- Dotfiles：<a href="https://codeberg.org/Yulliil/My_Artix_Configuration">Yulliil/My_Artix_Configuration</a>
-- 壁纸脚本：<a href="https://codeberg.org/Yulliil/wallpaper.sh">Yulliil/wallpaper.sh</a>
-- GTK 主题：<a href="https://codeberg.org/Yulliil/Materia-dark-trans-compact-wal">Yulliil/Materia-dark-trans-compact-wal</a></p>
+<p><strong>适用日期</strong>：2026-09-09
+<strong>系统</strong>：Artix Linux（s6 init） · SwayFX · Wayland
+<strong>仓库</strong>（四个）：</p>
+<table>
+<thead>
+<tr>
+<th>仓库</th>
+<th>地址</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>dotfiles</td>
+<td><a href="https://codeberg.org/Yulliil/My_Artix_Configuration">https://codeberg.org/Yulliil/My_Artix_Configuration</a></td>
+</tr>
+<tr>
+<td>GTK 主题</td>
+<td><a href="https://codeberg.org/Yulliil/Materia-dark-trans-compact-wal">https://codeberg.org/Yulliil/Materia-dark-trans-compact-wal</a></td>
+</tr>
+<tr>
+<td>壁纸脚本</td>
+<td><a href="https://codeberg.org/Yulliil/wallpaper.sh">https://codeberg.org/Yulliil/wallpaper.sh</a></td>
+</tr>
+<tr>
+<td>图标主题</td>
+<td><a href="https://codeberg.org/Yulliil/Fluent-icon-matugen">https://codeberg.org/Yulliil/Fluent-icon-matugen</a></td>
+</tr>
+</tbody>
+</table>
 </blockquote>
 <hr />
-<h2 id="1">1. 整体架构概览<a class="headerlink" href="#1" title="Permanent link">&para;</a></h2>
-<p>整套配置的核心思路是 <strong>壁纸驱动的全局动态配色</strong>——换一张壁纸，从窗口管理器边框、GTK 应用背景、终端配色、启动器主题、图片查看器到通知弹窗，全部自动跟着壁纸色调变化。</p>
-<h3 id="_1">配色管线流程<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h3>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>wallpaper.sh &lt;壁纸图片/视频/目录&gt;
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    │
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    ├─ 1. 检测后端 (Wayland / X11)
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    ├─ 2. 切换 GTK 主题到 alt（全透明过渡主题）
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    ├─ 3. 清理旧壁纸进程 (swaybg / mpvpaper)
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    ├─ 4. 视频？→ ffmpeg 提取缩略帧
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>    ├─ 5. matugen 从图片提取 Material Design 3 配色
-</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>    │       ├─ 生成 colors-sway              → ~/.cache/wallpaper.sh.d/
-</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>    │       ├─ 生成 colors-alacritty.toml     → ~/.cache/wallpaper.sh.d/
-</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>    │       ├─ 生成 colors-foot.ini           → ~/.cache/wallpaper.sh.d/
-</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>    │       ├─ 生成 rofi-colors.rasinc        → ~/.cache/wallpaper.sh.d/
-</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>    │       ├─ 生成 swayimg-colors.lua        → ~/.cache/wallpaper.sh.d/
-</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>    │       ├─ 生成 00-look.conf              → ~/.config/dunst/dunstrc.d/
-</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>    │       └─ 生成 GTK CSS 变量文件           → /tmp/Materia-dark-trans-compact-wal-color.css
-</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>    │
-</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>    ├─ 6. 设置壁纸 (swaybg / mpvpaper)
-</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>    ├─ 7. gsettings 设置深浅色模式 + 图标主题
-</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>    ├─ 8. gsettings 切换 GTK 主题回主主题（触发 GTK 应用重载新配色）
-</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>    └─ 9. wallpaper-reload.sh
-</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>            └─ 重启 dunst（加载新配色的配置片段）
-</span></code></pre></div>
-<p><strong>关键设计决策：</strong>
-- 使用 <strong>matugen</strong> 作为配色引擎，基于 Material Design 3 色彩科学提取壁纸配色
-- 配色文件统一缓存在 <code>~/.cache/wallpaper.sh.d/</code>，GTK 色值文件放 <code>/tmp/</code>，dunst 配色直接输出到 <code>~/.config/dunst/dunstrc.d/</code>
-- 各应用通过 <code>@import</code> / <code>import</code> / <code>include</code> / <code>dofile</code> 机制引用缓存中的配色文件，实现运行时动态换色
-- <strong>GTK 配色热重载</strong>通过「alt 主题切换」实现：换壁纸时先切到全透明的 alt 主题，matugen 写入新配色后再切回主主题，GTK 应用因主题变更自动重载 CSS
-- Waybar 通过 <code>reload_style_on_change</code> 自动监控 CSS 文件变更并重载，不再由脚本重启
-- 支持深色模式（默认）和浅色模式（<code>-l</code> 参数）</p>
+<h2 id="0">0 · 总览<a class="headerlink" href="#0" title="Permanent link">&para;</a></h2>
+<p>这套 rice 的核心设计是<strong>壁纸驱动一切配色</strong>。换一张壁纸，matugen 从中提取 Material You 色板，一次性生成所有组件的配色文件；各组件通过 <code>@import</code>、<code>include</code>、<code>dofile()</code> 或 symlink 引用生成产物，无需手动改色。</p>
+<h3 id="_1">配色管线覆盖范围<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>组件</th>
+<th>接入方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SwayFX（窗口边框色等）</td>
+<td><code>include</code> sway 配色文件</td>
+</tr>
+<tr>
+<td>Waybar</td>
+<td><code>@import url()</code> CSS 变量文件</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td><code>import</code> TOML 配色文件</td>
+</tr>
+<tr>
+<td>foot</td>
+<td><code>include</code> INI 配色文件</td>
+</tr>
+<tr>
+<td>Rofi</td>
+<td><code>@import</code> rasinc 配色文件</td>
+</tr>
+<tr>
+<td>Dunst</td>
+<td>配色文件直出到 <code>dunstrc.d/</code></td>
+</tr>
+<tr>
+<td>swayimg</td>
+<td><code>palette</code> 引用 Lua 配色文件</td>
+</tr>
+<tr>
+<td>GTK3 主题（M-d-t-c-w）</td>
+<td><code>@import url()</code> CSS 变量文件</td>
+</tr>
+<tr>
+<td>GTK4 主题（M-d-t-c-w）</td>
+<td>同上</td>
+</tr>
+<tr>
+<td>libadwaita</td>
+<td><code>@import url()</code> CSS 变量文件</td>
+</tr>
+<tr>
+<td>Chromium（通过 GTK）</td>
+<td>随 GTK 主题变色</td>
+</tr>
+<tr>
+<td>Qt / Kvantum</td>
+<td>随 GTK 配色</td>
+</tr>
+<tr>
+<td>图标主题（Fluent-*-matugen）</td>
+<td>matugen 生成 SVG → symlink 引用</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_2">运行时产物路径<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h3>
+<p>所有 matugen 生成的配色文件统一输出到 <strong><code>/tmp/wallpaper.sh.d/</code></strong>。</p>
+<p>唯一的例外是 Dunst，其配色文件直出到 <code>~/.config/dunst/dunstrc.d/00-look.conf</code>。</p>
+<p><code>/tmp</code> 下的产物在重启后消失——这是有意为之。重启后 wallpaper.sh 会重新运行并重新生成所有产物。在 wallpaper.sh 运行之前，各组件会 fallback 到各自配置文件里内嵌的默认色值。</p>
 <hr />
-<h2 id="2">2. 依赖清单<a class="headerlink" href="#2" title="Permanent link">&para;</a></h2>
-<h3 id="_2">核心依赖<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h3>
+<h2 id="1">1 · 依赖<a class="headerlink" href="#1" title="Permanent link">&para;</a></h2>
+<h3 id="_3">核心<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
 <tr>
-<th>组件</th>
+<th>包</th>
 <th>用途</th>
-<th>安装</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>SwayFX</strong></td>
-<td>窗口管理器（Sway 的 fork，支持模糊/动画）</td>
 <td><code>swayfx</code></td>
+<td>合成器（SwayFX = Sway + 模糊/圆角/动画）</td>
 </tr>
 <tr>
-<td><strong>matugen</strong></td>
-<td>从壁纸提取 Material Design 3 配色</td>
-<td>AUR: <code>matugen-bin</code></td>
-</tr>
-<tr>
-<td><strong>swaybg</strong></td>
-<td>静态壁纸</td>
-<td><code>swaybg</code></td>
-</tr>
-<tr>
-<td><strong>mpvpaper</strong></td>
-<td>视频壁纸</td>
-<td><code>mpvpaper</code></td>
-</tr>
-<tr>
-<td><strong>ffmpeg</strong></td>
-<td>视频缩略帧提取</td>
-<td><code>ffmpeg</code></td>
-</tr>
-<tr>
-<td><strong>waybar</strong></td>
-<td>状态栏</td>
 <td><code>waybar</code></td>
+<td>状态栏</td>
 </tr>
 <tr>
-<td><strong>alacritty</strong></td>
-<td>默认终端</td>
-<td><code>alacritty</code></td>
+<td><code>matugen</code></td>
+<td>Material You 配色生成</td>
 </tr>
 <tr>
-<td><strong>fish</strong></td>
-<td>Shell</td>
-<td><code>fish</code></td>
+<td><code>swaybg</code></td>
+<td>静态壁纸</td>
 </tr>
 <tr>
-<td><strong>rofi</strong></td>
-<td>应用启动器（Wayland 版用 <code>rofi-wayland</code>）</td>
+<td><code>mpvpaper</code></td>
+<td>视频壁纸</td>
+</tr>
+<tr>
 <td><code>rofi-wayland</code></td>
+<td>应用启动器</td>
 </tr>
 <tr>
-<td><strong>dunst</strong></td>
-<td>通知守护进程</td>
 <td><code>dunst</code></td>
+<td>通知守护进程</td>
 </tr>
 <tr>
-<td><strong>swayimg</strong></td>
-<td>图片查看器 + 图库（Lua 脚本配置，支持动态配色）</td>
-<td><code>swayimg</code></td>
+<td><code>gtklock</code></td>
+<td>锁屏</td>
 </tr>
 <tr>
-<td><strong>grim</strong></td>
-<td>截图</td>
-<td><code>grim</code></td>
+<td><code>alacritty</code></td>
+<td>默认终端</td>
 </tr>
 <tr>
-<td><strong>slurp</strong></td>
-<td>区域选择（配合截图）</td>
-<td><code>slurp</code></td>
-</tr>
-<tr>
-<td><strong>jq</strong></td>
-<td>JSON 处理（截图脚本用）</td>
-<td><code>jq</code></td>
-</tr>
-<tr>
-<td><strong>playerctl</strong></td>
-<td>媒体控制</td>
-<td><code>playerctl</code></td>
-</tr>
-<tr>
-<td><strong>brightnessctl</strong></td>
-<td>亮度控制</td>
-<td><code>brightnessctl</code></td>
-</tr>
-<tr>
-<td><strong>fcitx5</strong></td>
-<td>输入法</td>
-<td><code>fcitx5</code></td>
-</tr>
-</tbody>
-</table>
-<h3 id="_3">音频栈<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h3>
-<table>
-<thead>
-<tr>
-<th>组件</th>
-<th>用途</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>PipeWire</strong></td>
-<td>音频服务</td>
-</tr>
-<tr>
-<td><strong>pipewire-pulse</strong></td>
-<td>PulseAudio 兼容层</td>
-</tr>
-<tr>
-<td><strong>WirePlumber</strong></td>
-<td>会话管理</td>
-</tr>
-</tbody>
-</table>
-<h3 id="_4">外观依赖<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
-<table>
-<thead>
-<tr>
-<th>组件</th>
-<th>用途</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Materia-dark-trans-compact-wal</strong></td>
-<td>GTK3 主题（主主题）</td>
-</tr>
-<tr>
-<td><strong>Materia-dark-trans-compact-wal-alt</strong></td>
-<td>GTK3 主题（全透明过渡主题，用于换壁纸时的配色热重载）</td>
-</tr>
-<tr>
-<td><strong>Colloid-Pink-Dark / Colloid-Pink</strong></td>
-<td>图标主题（深/浅色各一套）</td>
-</tr>
-<tr>
-<td><strong>lingmo-dark</strong></td>
-<td>鼠标光标主题</td>
-</tr>
-<tr>
-<td><strong>Source Code Pro</strong></td>
-<td>终端/编辑器字体</td>
-</tr>
-<tr>
-<td><strong>FontAwesome</strong></td>
-<td>Waybar 图标字体</td>
-</tr>
-<tr>
-<td><strong>Noto Sans / Noto Sans CJK SC</strong></td>
-<td>UI 字体</td>
-</tr>
-</tbody>
-</table>
-<h3 id="_5">可选依赖<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h3>
-<table>
-<thead>
-<tr>
-<th>组件</th>
-<th>用途</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>foot</strong></td>
+<td><code>foot</code></td>
 <td>备用终端</td>
 </tr>
 <tr>
-<td><strong>pcmanfm</strong></td>
+<td><code>fish</code></td>
+<td>默认 shell</td>
+</tr>
+<tr>
+<td><code>pipewire</code> + <code>pipewire-pulse</code> + <code>wireplumber</code></td>
+<td>音频</td>
+</tr>
+<tr>
+<td><code>fcitx5</code></td>
+<td>输入法框架</td>
+</tr>
+<tr>
+<td><code>pcmanfm</code></td>
 <td>文件管理器</td>
 </tr>
 <tr>
-<td><strong>pavucontrol</strong></td>
-<td>音量控制面板</td>
+<td><code>polkit-gnome</code></td>
+<td>权限认证代理</td>
 </tr>
 <tr>
-<td><strong>nwg-displays</strong></td>
-<td>显示器配置工具</td>
-</tr>
-<tr>
-<td><strong>mpd + mpd-mpris</strong></td>
-<td>音乐播放</td>
-</tr>
-<tr>
-<td><strong>fastfetch</strong></td>
-<td>系统信息展示</td>
+<td><code>gnome-keyring</code></td>
+<td>密钥管理</td>
 </tr>
 </tbody>
 </table>
-<hr />
-<h2 id="3">3. 安装与部署<a class="headerlink" href="#3" title="Permanent link">&para;</a></h2>
-<h3 id="31">3.1 克隆仓库<a class="headerlink" href="#31" title="Permanent link">&para;</a></h3>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c1"># 1. Dotfiles</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>git<span class="w"> </span>clone<span class="w"> </span>https://codeberg.org/Yulliil/My_Artix_Configuration.git
-</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="c1"># 2. 壁纸脚本（克隆到你喜欢的位置，脚本会自动检测自身路径）</span>
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>git<span class="w"> </span>clone<span class="w"> </span>https://codeberg.org/Yulliil/wallpaper.sh.git<span class="w"> </span>~/Projects/wallpaper
-</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>
-</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="c1"># 3. GTK 主题</span>
-</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>git<span class="w"> </span>clone<span class="w"> </span>https://codeberg.org/Yulliil/Materia-dark-trans-compact-wal.git
-</span></code></pre></div>
-<h3 id="32-dotfiles">3.2 部署 Dotfiles<a class="headerlink" href="#32-dotfiles" title="Permanent link">&para;</a></h3>
-<p>将 <code>My_Artix_Configuration</code> 中的各目录复制到 <code>~/.config/</code>：</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nb">cd</span><span class="w"> </span>My_Artix_Configuration
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="c1"># 核心配置</span>
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>cp<span class="w"> </span>-r<span class="w"> </span>sway/<span class="w"> </span>~/.config/sway/
-</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>cp<span class="w"> </span>-r<span class="w"> </span>alacritty/<span class="w"> </span>~/.config/alacritty/
-</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>cp<span class="w"> </span>-r<span class="w"> </span>dunst/<span class="w"> </span>~/.config/dunst/
-</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>cp<span class="w"> </span>-r<span class="w"> </span>rofi/<span class="w"> </span>~/.config/rofi/
-</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>cp<span class="w"> </span>-r<span class="w"> </span>fish/<span class="w"> </span>~/.config/fish/
-</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>cp<span class="w"> </span>-r<span class="w"> </span>swayimg/<span class="w"> </span>~/.config/swayimg/
-</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>
-</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="c1"># 可选</span>
-</span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>cp<span class="w"> </span>-r<span class="w"> </span>foot/<span class="w"> </span>~/.config/foot/<span class="w">               </span><span class="c1"># 备用终端</span>
-</span><span id="__span-2-13"><a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a>cp<span class="w"> </span>-r<span class="w"> </span>aria2/<span class="w"> </span>~/.config/aria2/<span class="w">             </span><span class="c1"># 下载管理器</span>
-</span></code></pre></div>
-<h3 id="33-gtk">3.3 安装 GTK 主题<a class="headerlink" href="#33-gtk" title="Permanent link">&para;</a></h3>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="nb">cd</span><span class="w"> </span>Materia-dark-trans-compact-wal
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>
-</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="c1"># 复制主主题和 alt 过渡主题到系统主题目录（需要 root 权限）</span>
-</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>sudo<span class="w"> </span>cp<span class="w"> </span>-r<span class="w"> </span>Materia-dark-trans-compact-wal/<span class="w"> </span>/usr/share/themes/
-</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>sudo<span class="w"> </span>cp<span class="w"> </span>-r<span class="w"> </span>Materia-dark-trans-compact-wal-alt/<span class="w"> </span>/usr/share/themes/
-</span></code></pre></div>
-<blockquote>
-<p><strong>注意：</strong> 主题放在 <code>/usr/share/themes/</code> 下，修改 CSS 需要 <code>sudo</code>。如果你想无 root 编辑，可以放到 <code>~/.local/share/themes/</code> 下，但需要确认你的 GTK 设置能从该路径加载主题。<strong>两个主题都需要安装</strong>——主主题提供实际的配色和样式，alt 主题是全透明的过渡主题，用于换壁纸时触发 GTK 配色热重载。</p>
-</blockquote>
-<h3 id="34">3.4 初始化配色缓存<a class="headerlink" href="#34" title="Permanent link">&para;</a></h3>
-<p>首次使用前，需要运行一次 wallpaper.sh 来生成配色文件：</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="c1"># 创建缓存目录</span>
-</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>mkdir<span class="w"> </span>-p<span class="w"> </span>~/.cache/wallpaper.sh.d
-</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>
-</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="c1"># 运行壁纸脚本（会自动生成所有配色文件）</span>
-</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>~/Projects/wallpaper/wallpaper.sh<span class="w"> </span>~/Pictures/你的壁纸.png
-</span></code></pre></div>
-<h3 id="35-gtk">3.5 应用 GTK 主题<a class="headerlink" href="#35-gtk" title="Permanent link">&para;</a></h3>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="c1"># 通过 gsettings 设置 GTK 主题</span>
-</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>gsettings<span class="w"> </span><span class="nb">set</span><span class="w"> </span>org.gnome.desktop.interface<span class="w"> </span>gtk-theme<span class="w"> </span><span class="s2">"Materia-dark-trans-compact-wal"</span>
-</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>
-</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="c1"># 或者使用 nwg-look 等图形工具来选择主题</span>
-</span></code></pre></div>
-<hr />
-<h2 id="4-wallpapersh">4. wallpaper.sh 壁纸与配色引擎<a class="headerlink" href="#4-wallpapersh" title="Permanent link">&para;</a></h2>
-<p><strong>仓库：</strong> <a href="https://codeberg.org/Yulliil/wallpaper.sh">Yulliil/wallpaper.sh</a></p>
-<h3 id="41">4.1 基本用法<a class="headerlink" href="#41" title="Permanent link">&para;</a></h3>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="c1"># 设置单张图片壁纸（深色模式，默认）</span>
-</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>wallpaper.sh<span class="w"> </span>~/Pictures/wallpaper.png
-</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>
-</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="c1"># 从目录随机选择壁纸</span>
-</span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a>wallpaper.sh<span class="w"> </span>~/Pictures/wallpapers/
-</span><span id="__span-6-6"><a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a>
-</span><span id="__span-6-7"><a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="c1"># 浅色模式</span>
-</span><span id="__span-6-8"><a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a>wallpaper.sh<span class="w"> </span>-l<span class="w"> </span>~/Pictures/wallpaper.png
-</span><span id="__span-6-9"><a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a>
-</span><span id="__span-6-10"><a id="__codelineno-6-10" name="__codelineno-6-10" href="#__codelineno-6-10"></a><span class="c1"># 视频壁纸</span>
-</span><span id="__span-6-11"><a id="__codelineno-6-11" name="__codelineno-6-11" href="#__codelineno-6-11"></a>wallpaper.sh<span class="w"> </span>~/Videos/loop.mp4
-</span><span id="__span-6-12"><a id="__codelineno-6-12" name="__codelineno-6-12" href="#__codelineno-6-12"></a>
-</span><span id="__span-6-13"><a id="__codelineno-6-13" name="__codelineno-6-13" href="#__codelineno-6-13"></a><span class="c1"># 帮助</span>
-</span><span id="__span-6-14"><a id="__codelineno-6-14" name="__codelineno-6-14" href="#__codelineno-6-14"></a>wallpaper.sh<span class="w"> </span>-h
-</span></code></pre></div>
-<p><strong>支持的格式：</strong> <code>png</code>、<code>jpg</code>、<code>jpeg</code>、<code>mp4</code>、<code>mkv</code></p>
-<h3 id="42">4.2 深色 / 浅色模式<a class="headerlink" href="#42" title="Permanent link">&para;</a></h3>
+<h3 id="_4">工具<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
 <tr>
-<th>参数</th>
-<th>背景透明度</th>
-<th>Backdrop 透明度</th>
-<th>图标主题</th>
-<th>GTK 配色方案</th>
+<th>包</th>
+<th>用途</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>默认（深色）</td>
-<td>0.7</td>
-<td>0.8</td>
-<td>Colloid-Pink-Dark</td>
-<td><code>prefer-dark</code></td>
+<td><code>grim</code></td>
+<td>截图</td>
 </tr>
 <tr>
-<td><code>-l</code>（浅色）</td>
-<td>0.5</td>
-<td>0.6</td>
-<td>Colloid-Pink</td>
-<td><code>prefer-light</code></td>
+<td><code>slurp</code></td>
+<td>区域选择</td>
+</tr>
+<tr>
+<td><code>brightnessctl</code></td>
+<td>亮度控制</td>
+</tr>
+<tr>
+<td><code>playerctl</code></td>
+<td>媒体控制</td>
+</tr>
+<tr>
+<td><code>ffmpeg</code></td>
+<td>视频壁纸帧提取</td>
+</tr>
+<tr>
+<td><code>swayimg</code></td>
+<td>图片查看器</td>
+</tr>
+<tr>
+<td><code>galculator</code></td>
+<td>计算器</td>
 </tr>
 </tbody>
 </table>
-<p>切换模式时，wallpaper.sh 会自动通过 <code>gsettings</code> 更新系统级的 <code>color-scheme</code> 和 <code>icon-theme</code>。</p>
-<h3 id="43-gtk">4.3 GTK 配色热重载机制<a class="headerlink" href="#43-gtk" title="Permanent link">&para;</a></h3>
-<p>换壁纸时 GTK 应用需要重新读取 <code>/tmp/</code> 下的配色文件才能更新颜色。wallpaper.sh 通过<strong>双主题切换</strong>实现这一点：</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>1. gsettings 切换到 Materia-dark-trans-compact-wal-alt（全透明过渡主题）
-</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>2. matugen 生成新配色 → 写入 /tmp/Materia-dark-trans-compact-wal-color.css
-</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>3. 设置壁纸 + 更新 gsettings (color-scheme, icon-theme)
-</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a>4. gsettings 切换回 Materia-dark-trans-compact-wal（主主题）
-</span></code></pre></div>
-<p>GTK 检测到主题名称变更，会重新加载 CSS → <code>@import</code> 读取已更新的配色文件 → 新配色立即生效。这比重启应用或手动 <code>swaymsg reload</code> 更优雅。</p>
-<p><strong>alt 主题</strong>（<code>Materia-dark-trans-compact-wal-alt</code>）的所有颜色变量定义为 <code>transparent</code>，切换的瞬间窗口会短暂变为全透明（只有文字可见），形成一个视觉上的「淡出→淡入」过渡效果。</p>
-<h3 id="44-matugen">4.4 matugen 配色引擎<a class="headerlink" href="#44-matugen" title="Permanent link">&para;</a></h3>
-<p>wallpaper.sh 使用 <a href="https://github.com/InioX/matugen">matugen</a> 作为配色引擎。matugen 基于 Material Design 3 的色彩算法从壁纸中提取配色方案。</p>
-<p><strong>matugen.toml 模板配置：</strong></p>
-<div class="language-toml highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="k">[templates.foot]</span>
-</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="n">input_path</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">'templates/colors-foot.ini'</span>
-</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="n">output_path</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">'~/.cache/wallpaper.sh.d/colors-foot.ini'</span>
-</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a>
-</span><span id="__span-8-5"><a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="k">[templates.alacritty]</span>
-</span><span id="__span-8-6"><a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a><span class="n">input_path</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">'templates/colors-alacritty.toml'</span>
-</span><span id="__span-8-7"><a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a><span class="n">output_path</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">'~/.cache/wallpaper.sh.d/colors-alacritty.toml'</span>
-</span><span id="__span-8-8"><a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a>
-</span><span id="__span-8-9"><a id="__codelineno-8-9" name="__codelineno-8-9" href="#__codelineno-8-9"></a><span class="k">[templates.gtk]</span>
-</span><span id="__span-8-10"><a id="__codelineno-8-10" name="__codelineno-8-10" href="#__codelineno-8-10"></a><span class="n">input_path</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">'templates/Materia-dark-trans-compact-wal-color.css'</span>
-</span><span id="__span-8-11"><a id="__codelineno-8-11" name="__codelineno-8-11" href="#__codelineno-8-11"></a><span class="n">output_path</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">'/tmp/Materia-dark-trans-compact-wal-color.css'</span>
-</span><span id="__span-8-12"><a id="__codelineno-8-12" name="__codelineno-8-12" href="#__codelineno-8-12"></a>
-</span><span id="__span-8-13"><a id="__codelineno-8-13" name="__codelineno-8-13" href="#__codelineno-8-13"></a><span class="k">[templates.sway]</span>
-</span><span id="__span-8-14"><a id="__codelineno-8-14" name="__codelineno-8-14" href="#__codelineno-8-14"></a><span class="n">input_path</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">'templates/colors-sway'</span>
-</span><span id="__span-8-15"><a id="__codelineno-8-15" name="__codelineno-8-15" href="#__codelineno-8-15"></a><span class="n">output_path</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">'~/.cache/wallpaper.sh.d/colors-sway'</span>
-</span><span id="__span-8-16"><a id="__codelineno-8-16" name="__codelineno-8-16" href="#__codelineno-8-16"></a>
-</span><span id="__span-8-17"><a id="__codelineno-8-17" name="__codelineno-8-17" href="#__codelineno-8-17"></a><span class="k">[templates.rofi]</span>
-</span><span id="__span-8-18"><a id="__codelineno-8-18" name="__codelineno-8-18" href="#__codelineno-8-18"></a><span class="n">input_path</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">'templates/rofi-colors.rasinc'</span>
-</span><span id="__span-8-19"><a id="__codelineno-8-19" name="__codelineno-8-19" href="#__codelineno-8-19"></a><span class="n">output_path</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">'~/.cache/wallpaper.sh.d/rofi-colors.rasinc'</span>
-</span><span id="__span-8-20"><a id="__codelineno-8-20" name="__codelineno-8-20" href="#__codelineno-8-20"></a>
-</span><span id="__span-8-21"><a id="__codelineno-8-21" name="__codelineno-8-21" href="#__codelineno-8-21"></a><span class="k">[templates.dunst]</span>
-</span><span id="__span-8-22"><a id="__codelineno-8-22" name="__codelineno-8-22" href="#__codelineno-8-22"></a><span class="n">input_path</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">'templates/00-look.conf'</span>
-</span><span id="__span-8-23"><a id="__codelineno-8-23" name="__codelineno-8-23" href="#__codelineno-8-23"></a><span class="n">output_path</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">'~/.config/dunst/dunstrc.d/00-look.conf'</span>
-</span><span id="__span-8-24"><a id="__codelineno-8-24" name="__codelineno-8-24" href="#__codelineno-8-24"></a>
-</span><span id="__span-8-25"><a id="__codelineno-8-25" name="__codelineno-8-25" href="#__codelineno-8-25"></a><span class="k">[templates.swayimg]</span>
-</span><span id="__span-8-26"><a id="__codelineno-8-26" name="__codelineno-8-26" href="#__codelineno-8-26"></a><span class="n">input_path</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">'templates/swayimg-colors.lua'</span>
-</span><span id="__span-8-27"><a id="__codelineno-8-27" name="__codelineno-8-27" href="#__codelineno-8-27"></a><span class="n">output_path</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s1">'~/.cache/wallpaper.sh.d/swayimg-colors.lua'</span>
-</span></code></pre></div>
-<p><strong>生成的配色文件与消费者对应关系：</strong></p>
+<h3 id="_5">字体<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
 <tr>
-<th>生成文件</th>
-<th>路径</th>
-<th>消费者</th>
-<th>重载方式</th>
+<th>字体</th>
+<th>用途</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>colors-sway</code></td>
-<td><code>~/.cache/wallpaper.sh.d/</code></td>
-<td>SwayFX (窗口边框颜色)</td>
-<td><code>swaymsg reload</code></td>
+<td>Noto Sans / Noto Sans CJK</td>
+<td>UI 字体</td>
 </tr>
 <tr>
-<td><code>colors-alacritty.toml</code></td>
-<td><code>~/.cache/wallpaper.sh.d/</code></td>
-<td>Alacritty 终端</td>
-<td><code>live_config_reload = true</code>（自动监控文件变化）</td>
+<td>Source Code Pro</td>
+<td>Rofi 字体</td>
 </tr>
 <tr>
-<td><code>colors-foot.ini</code></td>
-<td><code>~/.cache/wallpaper.sh.d/</code></td>
-<td>foot 终端</td>
-<td>需重启 foot（见 §7.2 说明）</td>
-</tr>
-<tr>
-<td><code>rofi-colors.rasinc</code></td>
-<td><code>~/.cache/wallpaper.sh.d/</code></td>
-<td>Rofi 启动器</td>
-<td>下次启动时生效</td>
-</tr>
-<tr>
-<td><code>swayimg-colors.lua</code></td>
-<td><code>~/.cache/wallpaper.sh.d/</code></td>
-<td>swayimg 图片查看器</td>
-<td>下次启动时生效</td>
-</tr>
-<tr>
-<td><code>00-look.conf</code></td>
-<td><code>~/.config/dunst/dunstrc.d/</code></td>
-<td>Dunst 通知</td>
-<td><code>wallpaper-reload.sh</code> 重启 dunst</td>
-</tr>
-<tr>
-<td><code>Materia-...-color.css</code></td>
-<td><code>/tmp/</code></td>
-<td>GTK 主题 + Waybar</td>
-<td>GTK: alt 主题切换触发重载；Waybar: <code>reload_style_on_change</code></td>
+<td>Material Symbols</td>
+<td>Waybar 图标字体（通过 pango <code>&lt;span&gt;</code> 指定）</td>
 </tr>
 </tbody>
 </table>
-<h3 id="45">4.5 模板变量体系<a class="headerlink" href="#45" title="Permanent link">&para;</a></h3>
-<p>matugen 模板使用两套变量命名空间：</p>
-<p><strong>Material Design 3 语义色：</strong>
-- <code>{{colors.primary.default.hex}}</code> — 主色调
-- <code>{{colors.surface_container.default.rgba}}</code> — 容器表面色（带 alpha，用于透明背景）
-- <code>{{colors.background.default.hex_alpha}}</code> — 背景色（带 alpha）
-- <code>{{colors.background.default.alpha_hex_stripped}}</code> — 背景色（AARRGGBB 格式去 <code>#</code>，用于 swayimg Lua）
-- <code>{{colors.tertiary.default.hex}}</code> — 第三色调
-- <code>{{colors.on_surface.default.hex}}</code> — 表面上的文字色
-- 等等……</p>
-<p><strong>Base16 调色板：</strong>
-- <code>{{base16.base00.default.hex}}</code> 到 <code>{{base16.base0f.default.hex}}</code> — 16 色调色板
-- <code>{{base16.base00.default.alpha}}</code> — 当前模式的透明度值（由 <code>--opacity</code> 参数决定）</p>
-<p><strong>模板内运算：</strong></p>
-<p>GTK 模板中使用了 matugen 的嵌套模板语法实现透明度计算：</p>
-<div class="language-css highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="p">@</span><span class="k">define-color</span><span class="w"> </span><span class="nt">background_backdrop</span><span class="w"> </span><span class="nt">alpha</span><span class="o">(</span><span class="p">@</span><span class="k">background_no_alpha</span><span class="o">,</span><span class="w"> </span><span class="p">{{</span><span class="w"> </span><span class="err">{{</span><span class="w"> </span><span class="err">base16.base00.default.alpha</span><span class="w"> </span><span class="p">}}</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nt">0</span><span class="p">.</span><span class="nc">1</span><span class="w"> </span><span class="err">}}</span><span class="o">)</span><span class="p">;</span>
-</span></code></pre></div>
-<p>这确保 backdrop（失焦）状态的透明度始终比正常状态高 0.1（深色模式 0.7→0.8，浅色模式 0.5→0.6）。</p>
-<h3 id="46-dotfiles">4.6 与 dotfiles 的集成<a class="headerlink" href="#46-dotfiles" title="Permanent link">&para;</a></h3>
-<p>dotfiles 中的 Sway 主配置文件通过以下机制与 wallpaper.sh 联动：</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="c1"># sway/config 中：</span>
-</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="c1"># 1. 引入 wallpaper.sh 生成的 SwayFX 配色</span>
-</span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a>include<span class="w"> </span>~/.cache/wallpaper.sh.d/colors-sway
-</span><span id="__span-10-4"><a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a>
-</span><span id="__span-10-5"><a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a><span class="c1"># 2. 窗口边框颜色使用生成的变量</span>
-</span><span id="__span-10-6"><a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a>client.focused<span class="w">   </span><span class="nv">$foreground</span><span class="w"> </span><span class="nv">$foreground</span><span class="w"> </span><span class="nv">$foreground</span><span class="w"> </span><span class="nv">$primary_color</span>
-</span><span id="__span-10-7"><a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a>client.unfocused<span class="w">  </span><span class="nv">$background</span><span class="w"> </span><span class="nv">$background</span><span class="w"> </span><span class="nv">$background</span>
-</span><span id="__span-10-8"><a id="__codelineno-10-8" name="__codelineno-10-8" href="#__codelineno-10-8"></a>
-</span><span id="__span-10-9"><a id="__codelineno-10-9" name="__codelineno-10-9" href="#__codelineno-10-9"></a><span class="c1"># 3. 启动时运行 wallpaper.sh</span>
-</span><span id="__span-10-10"><a id="__codelineno-10-10" name="__codelineno-10-10" href="#__codelineno-10-10"></a><span class="nb">exec</span><span class="w"> </span>~/Projects/wallpaper/wallpaper.sh<span class="w"> </span>~/Pictures/wallpaper/cycle/
-</span></code></pre></div>
+<h3 id="_6">主题<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>名称</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GTK 主题</td>
+<td>Materia-dark-trans-compact-wal（自制）</td>
+</tr>
+<tr>
+<td>图标主题</td>
+<td>Fluent-dark-matugen / Fluent-light-matugen（自制）</td>
+</tr>
+<tr>
+<td>光标主题</td>
+<td>lingmo-dark 20px</td>
+</tr>
+</tbody>
+</table>
 <hr />
-<h2 id="5-gtk-materia-dark-trans-compact-wal">5. GTK 主题：Materia-dark-trans-compact-wal<a class="headerlink" href="#5-gtk-materia-dark-trans-compact-wal" title="Permanent link">&para;</a></h2>
-<p><strong>仓库：</strong> <a href="https://codeberg.org/Yulliil/Materia-dark-trans-compact-wal">Yulliil/Materia-dark-trans-compact-wal</a></p>
-<h3 id="51">5.1 主题特性<a class="headerlink" href="#51" title="Permanent link">&para;</a></h3>
-<p>这是一个基于 <a href="https://github.com/nana-4/materia-theme">Materia</a> (Materia-dark-compact 变体) 深度定制的 GTK 主题，主要特性：</p>
-<ul>
-<li><strong>半透明背景</strong>：窗口背景使用 RGBA 颜色，壁纸可透过窗口显示（"trans" 的含义）</li>
-<li><strong>紧凑布局</strong>：按钮 24px、输入框 32px、标题栏 40px（"compact" 的含义）</li>
-<li><strong>动态配色</strong>：通过 <code>@import</code> 引用 wallpaper.sh 生成的 CSS 变量文件，配色跟随壁纸变化（"wal" 的含义）</li>
-<li><strong>Backdrop 状态响应</strong>：失焦窗口背景自动变暗，带 0.25s 过渡动画</li>
-<li><strong>Material Design 动效</strong>：点击涟漪、阴影层级、标准贝塞尔曲线</li>
-</ul>
-<h3 id="52">5.2 主题仓库结构<a class="headerlink" href="#52" title="Permanent link">&para;</a></h3>
-<p>仓库中包含三套主题：</p>
+<h2 id="2">2 · 安装<a class="headerlink" href="#2" title="Permanent link">&para;</a></h2>
+<h3 id="21">2.1 克隆仓库<a class="headerlink" href="#21" title="Permanent link">&para;</a></h3>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="c1"># dotfiles</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>git<span class="w"> </span>clone<span class="w"> </span>https://codeberg.org/Yulliil/My_Artix_Configuration.git<span class="w"> </span>~/.config-rice
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="c1"># GTK 主题</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>git<span class="w"> </span>clone<span class="w"> </span>https://codeberg.org/Yulliil/Materia-dark-trans-compact-wal.git
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="c1"># 壁纸脚本</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>git<span class="w"> </span>clone<span class="w"> </span>https://codeberg.org/Yulliil/wallpaper.sh.git<span class="w"> </span>~/Projects/wallpaper
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="c1"># 图标主题</span>
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>git<span class="w"> </span>clone<span class="w"> </span>https://codeberg.org/Yulliil/Fluent-icon-matugen.git
+</span></code></pre></div>
+<h3 id="22-dotfiles">2.2 部署 dotfiles<a class="headerlink" href="#22-dotfiles" title="Permanent link">&para;</a></h3>
+<p>将 <code>~/.config-rice</code> 下的各目录部署到 <code>~/.config/</code> 对应位置：</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>~/.config-rice/sway/       →  ~/.config/sway/
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>~/.config-rice/alacritty/  →  ~/.config/alacritty/
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>~/.config-rice/foot/       →  ~/.config/foot/
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>~/.config-rice/rofi/       →  ~/.config/rofi/
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>~/.config-rice/dunst/      →  ~/.config/dunst/
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>~/.config-rice/swayimg/    →  ~/.config/swayimg/
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>~/.config-rice/waybar/     →  （不需要，waybar 由 sway/config 指定路径启动）
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>~/.config-rice/fish/       →  ~/.config/fish/
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>~/.config-rice/wal/        →  ~/.config/wal/
+</span></code></pre></div>
+<p>可以 symlink 也可以直接拷贝。waybar 的配置和样式文件在 <code>sway/</code> 目录下（<code>waybar_config_material_symbols_sim.jsonc</code> 和 <code>waybar_style.css</code>），通过 sway config 里的 <code>exec waybar -c ... -s ...</code> 指定路径启动。</p>
+<h3 id="23-gtk">2.3 安装 GTK 主题<a class="headerlink" href="#23-gtk" title="Permanent link">&para;</a></h3>
+<p>GTK 主题包含两个变体：</p>
+<table>
+<thead>
+<tr>
+<th>变体</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Materia-dark-trans-compact-wal</code></td>
+<td>正式主题（透明背景 + 动态配色）</td>
+</tr>
+<tr>
+<td><code>Materia-dark-trans-compact-wal-alt</code></td>
+<td>中间态（wallpaper.sh 换色时临时切到此主题触发 GTK 热重载，再切回正式主题）</td>
+</tr>
+</tbody>
+</table>
+<p><strong>GTK3</strong>：将两个变体目录复制到 <code>/usr/share/themes/</code>：</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>sudo<span class="w"> </span>cp<span class="w"> </span>-r<span class="w"> </span>Materia-dark-trans-compact-wal<span class="w"> </span>/usr/share/themes/
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>sudo<span class="w"> </span>cp<span class="w"> </span>-r<span class="w"> </span>Materia-dark-trans-compact-wal-alt<span class="w"> </span>/usr/share/themes/
+</span></code></pre></div>
+<p><strong>GTK4</strong>：GTK4 主题文件（<code>gtk-4.0/</code> 目录）同样在两个变体下，安装路径为 <code>/usr/share/Materia-dark-trans-compact-wal/gtk-4.0/</code> 和 <code>/usr/share/Materia-dark-trans-compact-wal-alt/gtk-4.0/</code>。</p>
+<p><strong>libadwaita</strong>：仓库根目录的 <code>libadwaita.css</code> 需要链接到用户配置目录：</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>ln<span class="w"> </span>-sf<span class="w"> </span>/path/to/Materia-dark-trans-compact-wal/libadwaita.css<span class="w"> </span>~/.config/gtk-4.0/gtk.css
+</span></code></pre></div>
+<p>libadwaita.css 内部通过 <code>@import url("/tmp/wallpaper.sh.d/Materia-dark-trans-compact-wal-color.css")</code> 引用 matugen 生成的色值文件，并将 Material You 色板映射到 libadwaita 的语义变量（<code>window_bg_color</code>、<code>accent_color</code> 等）。</p>
+<h3 id="24">2.4 安装图标主题<a class="headerlink" href="#24" title="Permanent link">&para;</a></h3>
+<p>图标仓库包含三个主题：</p>
 <table>
 <thead>
 <tr>
@@ -2367,548 +1580,99 @@
 </thead>
 <tbody>
 <tr>
-<td><code>Materia-dark-trans-compact-wal/gtk-3.0/</code></td>
-<td><strong>主主题（GTK3）</strong>——完整的 7300+ 行 CSS，半透明背景、动态配色、所有 widget 适配</td>
+<td><code>Fluent-dark-matugen</code></td>
+<td>深色图标主题，主题色由 matugen 动态生成</td>
 </tr>
 <tr>
-<td><code>Materia-dark-trans-compact-wal/gtk-4.0/</code></td>
-<td><strong>libadwaita 适配（GTK4）</strong>——57 行 CSS，仅映射 matugen 变量到 libadwaita 色彩变量和窗口圆角</td>
+<td><code>Fluent-light-matugen</code></td>
+<td>浅色图标主题，与 dark 共享同一份动态色图标</td>
 </tr>
 <tr>
-<td><code>Materia-dark-trans-compact-wal-alt/</code></td>
-<td><strong>过渡主题</strong>——所有颜色定义为 <code>transparent</code>，用于换壁纸时的配色热重载过渡</td>
+<td><code>Fluent-blank</code></td>
+<td>中间态（主题色替换为透明，与 M-d-t-c-w-alt 的角色相同）</td>
 </tr>
 </tbody>
 </table>
-<h3 id="53-fallback">5.3 配色加载顺序与 Fallback<a class="headerlink" href="#53-fallback" title="Permanent link">&para;</a></h3>
-<p><strong>GTK3 主主题</strong>的配色加载采用两层 <code>@import</code>：</p>
-<div class="language-css highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="p">@</span><span class="k">import</span><span class="w"> </span><span class="nt">url</span><span class="o">(</span><span class="s2">"colors-fallback.css"</span><span class="o">)</span><span class="p">;</span><span class="w">                          </span><span class="c">/* 1. 静态兜底色 */</span>
-</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="p">@</span><span class="k">import</span><span class="w"> </span><span class="nt">url</span><span class="o">(</span><span class="s2">"/tmp/Materia-dark-trans-compact-wal-color.css"</span><span class="o">)</span><span class="p">;</span><span class="w"> </span><span class="c">/* 2. matugen 动态色（覆盖兜底） */</span>
+<p>将三个主题目录复制到系统图标目录：</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>sudo<span class="w"> </span>cp<span class="w"> </span>-r<span class="w"> </span>Fluent-dark-matugen<span class="w"> </span>/usr/share/icons/
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>sudo<span class="w"> </span>cp<span class="w"> </span>-r<span class="w"> </span>Fluent-light-matugen<span class="w"> </span>/usr/share/icons/
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>sudo<span class="w"> </span>cp<span class="w"> </span>-r<span class="w"> </span>Fluent-blank<span class="w"> </span>/usr/share/icons/
 </span></code></pre></div>
-<p><strong>加载逻辑：</strong>
-1. 首先加载 <code>colors-fallback.css</code>，提供一套完整的静态深色配色方案（基于默认深灰色调）
-2. 然后加载 <code>/tmp/</code> 下 matugen 生成的动态配色文件，覆盖兜底色值
-3. 如果 <code>/tmp/</code> 下的文件不存在（如刚开机尚未运行 wallpaper.sh），主题仍然可以正常工作——使用兜底配色</p>
-<p><strong>Fallback 配色方案：</strong></p>
-<div class="language-css highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="p">@</span><span class="k">define-color</span><span class="w"> </span><span class="nt">background</span><span class="w"> </span><span class="nt">alpha</span><span class="o">(</span><span class="p">#</span><span class="nn">121212</span><span class="o">,</span><span class="w"> </span><span class="nt">0</span><span class="p">.</span><span class="nc">7</span><span class="o">)</span><span class="p">;</span>
-</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="p">@</span><span class="k">define-color</span><span class="w"> </span><span class="nt">background_backdrop</span><span class="w"> </span><span class="nt">alpha</span><span class="o">(</span><span class="p">#</span><span class="nn">121212</span><span class="o">,</span><span class="w"> </span><span class="nt">0</span><span class="p">.</span><span class="nc">8</span><span class="o">)</span><span class="p">;</span>
-</span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a><span class="p">@</span><span class="k">define-color</span><span class="w"> </span><span class="nt">primary</span><span class="w"> </span><span class="p">#</span><span class="nn">8ab4f8</span><span class="p">;</span>
-</span><span id="__span-12-4"><a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a><span class="p">@</span><span class="k">define-color</span><span class="w"> </span><span class="nt">primary_container</span><span class="w"> </span><span class="p">#</span><span class="nn">799eda</span><span class="p">;</span>
-</span><span id="__span-12-5"><a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a><span class="c">/* ... base16 color0 ~ color15 */</span>
+<p>图标主题中 <code>scalable/places/</code> 下涉及主题色的 SVG 是 symlink，指向 <code>/tmp/wallpaper.sh.d/Fluent-dark-matugen/</code> 下的 matugen 生成产物。其余图标是独立的常规 SVG 文件。</p>
+<p><code>Inherits=hicolor</code>——未覆盖的图标 fallback 到 hicolor。</p>
+<h3 id="25-wallpapersh">2.5 配置 wallpaper.sh<a class="headerlink" href="#25-wallpapersh" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong><code>custom.sh</code></strong>：在 <code>~/Projects/wallpaper/</code> 下创建 <code>custom.sh</code>，用于覆盖默认变量：</li>
+</ol>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="nv">icon_dark</span><span class="o">=</span>Fluent-dark-matugen
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="nv">icon_light</span><span class="o">=</span>Fluent-light-matugen
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="nv">opacity_dark</span><span class="o">=</span><span class="m">0</span>.7
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="nv">opacity_light</span><span class="o">=</span><span class="m">0</span>.5
 </span></code></pre></div>
-<p><strong>GTK4 / libadwaita 主题</strong>的配色加载方式不同——fallback 色值内联在 CSS 顶部，然后通过 <code>@import</code> 覆盖：</p>
-<div class="language-css highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="c">/** Fallback **/</span>
-</span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="p">@</span><span class="k">define-color</span><span class="w"> </span><span class="nt">background</span><span class="w"> </span><span class="nt">alpha</span><span class="o">(</span><span class="p">#</span><span class="nn">121212</span><span class="o">,</span><span class="w"> </span><span class="nt">0</span><span class="p">.</span><span class="nc">7</span><span class="o">)</span><span class="p">;</span>
-</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="c">/* ... */</span>
-</span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a>
-</span><span id="__span-13-5"><a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a><span class="p">@</span><span class="k">import</span><span class="w"> </span><span class="nt">url</span><span class="o">(</span><span class="s2">"/tmp/Materia-dark-trans-compact-wal-color.css"</span><span class="o">)</span><span class="p">;</span>
-</span><span id="__span-13-6"><a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a>
-</span><span id="__span-13-7"><a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a><span class="p">@</span><span class="k">define-color</span><span class="w"> </span><span class="nt">window_bg_color</span><span class="w"> </span><span class="p">@</span><span class="k">background</span><span class="p">;</span>
-</span><span id="__span-13-8"><a id="__codelineno-13-8" name="__codelineno-13-8" href="#__codelineno-13-8"></a><span class="p">@</span><span class="k">define-color</span><span class="w"> </span><span class="nt">headerbar_bg_color</span><span class="w"> </span><span class="p">@</span><span class="k">background</span><span class="p">;</span>
-</span><span id="__span-13-9"><a id="__codelineno-13-9" name="__codelineno-13-9" href="#__codelineno-13-9"></a><span class="p">@</span><span class="k">define-color</span><span class="w"> </span><span class="nt">accent_color</span><span class="w"> </span><span class="p">@</span><span class="k">primary</span><span class="p">;</span>
-</span><span id="__span-13-10"><a id="__codelineno-13-10" name="__codelineno-13-10" href="#__codelineno-13-10"></a><span class="c">/* ... 映射到 libadwaita 变量 ... */</span>
-</span><span id="__span-13-11"><a id="__codelineno-13-11" name="__codelineno-13-11" href="#__codelineno-13-11"></a>
-</span><span id="__span-13-12"><a id="__codelineno-13-12" name="__codelineno-13-12" href="#__codelineno-13-12"></a><span class="p">:</span><span class="nd">root</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-13-13"><a id="__codelineno-13-13" name="__codelineno-13-13" href="#__codelineno-13-13"></a><span class="w">    </span><span class="nt">--window-radius</span><span class="o">:</span><span class="w"> </span><span class="nt">0px</span><span class="o">;</span>
-</span><span id="__span-13-14"><a id="__codelineno-13-14" name="__codelineno-13-14" href="#__codelineno-13-14"></a><span class="w">    </span><span class="c">/* ... */</span>
-</span><span id="__span-13-15"><a id="__codelineno-13-15" name="__codelineno-13-15" href="#__codelineno-13-15"></a><span class="p">}</span>
-</span></code></pre></div>
-<h3 id="54">5.4 动态配色变量<a class="headerlink" href="#54" title="Permanent link">&para;</a></h3>
-<p>matugen 生成的 <code>/tmp/Materia-dark-trans-compact-wal-color.css</code> 提供以下变量：</p>
-<div class="language-css highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="c">/* 背景色 */</span>
-</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a><span class="p">@</span><span class="k">define-color</span><span class="w"> </span><span class="nt">background</span><span class="w"> </span><span class="o">&lt;</span><span class="nt">surface_container</span><span class="w"> </span><span class="nt">RGBA</span><span class="o">&gt;</span><span class="p">;</span><span class="w">            </span><span class="c">/* 带 alpha 透明 */</span>
-</span><span id="__span-14-3"><a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a><span class="p">@</span><span class="k">define-color</span><span class="w"> </span><span class="nt">background_no_alpha</span><span class="w"> </span><span class="o">&lt;</span><span class="nt">surface_container</span><span class="w"> </span><span class="nt">RGB</span><span class="o">&gt;</span><span class="p">;</span><span class="w">    </span><span class="c">/* 不带 alpha */</span>
-</span><span id="__span-14-4"><a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a><span class="p">@</span><span class="k">define-color</span><span class="w"> </span><span class="nt">background_backdrop</span><span class="w"> </span><span class="nt">alpha</span><span class="o">(</span><span class="p">@</span><span class="k">background_no_alpha</span><span class="o">,</span><span class="w"> </span><span class="o">&lt;</span><span class="nt">alpha</span><span class="o">+</span><span class="nt">0</span><span class="p">.</span><span class="nc">1</span><span class="o">&gt;)</span><span class="p">;</span>
-</span><span id="__span-14-5"><a id="__codelineno-14-5" name="__codelineno-14-5" href="#__codelineno-14-5"></a>
-</span><span id="__span-14-6"><a id="__codelineno-14-6" name="__codelineno-14-6" href="#__codelineno-14-6"></a><span class="c">/* Base16 调色板 */</span>
-</span><span id="__span-14-7"><a id="__codelineno-14-7" name="__codelineno-14-7" href="#__codelineno-14-7"></a><span class="p">@</span><span class="k">define-color</span><span class="w"> </span><span class="nt">color0</span><span class="w">  </span><span class="nt">到</span><span class="w">  </span><span class="p">@</span><span class="k">define-color</span><span class="w"> </span><span class="nt">color15</span><span class="p">;</span>
-</span><span id="__span-14-8"><a id="__codelineno-14-8" name="__codelineno-14-8" href="#__codelineno-14-8"></a>
-</span><span id="__span-14-9"><a id="__codelineno-14-9" name="__codelineno-14-9" href="#__codelineno-14-9"></a><span class="c">/* Material Design 语义色 */</span>
-</span><span id="__span-14-10"><a id="__codelineno-14-10" name="__codelineno-14-10" href="#__codelineno-14-10"></a><span class="p">@</span><span class="k">define-color</span><span class="w"> </span><span class="nt">primary</span><span class="w"> </span><span class="o">...</span><span class="p">;</span>
-</span><span id="__span-14-11"><a id="__codelineno-14-11" name="__codelineno-14-11" href="#__codelineno-14-11"></a><span class="p">@</span><span class="k">define-color</span><span class="w"> </span><span class="nt">primary_container</span><span class="w"> </span><span class="o">...</span><span class="p">;</span>
-</span><span id="__span-14-12"><a id="__codelineno-14-12" name="__codelineno-14-12" href="#__codelineno-14-12"></a><span class="p">@</span><span class="k">define-color</span><span class="w"> </span><span class="nt">tertiary</span><span class="w"> </span><span class="o">...</span><span class="p">;</span>
-</span><span id="__span-14-13"><a id="__codelineno-14-13" name="__codelineno-14-13" href="#__codelineno-14-13"></a><span class="p">@</span><span class="k">define-color</span><span class="w"> </span><span class="nt">tertiary_container</span><span class="w"> </span><span class="o">...</span><span class="p">;</span>
-</span><span id="__span-14-14"><a id="__codelineno-14-14" name="__codelineno-14-14" href="#__codelineno-14-14"></a><span class="p">@</span><span class="k">define-color</span><span class="w"> </span><span class="nt">surface</span><span class="w"> </span><span class="o">...</span><span class="p">;</span>
-</span></code></pre></div>
-<p><strong>GTK 3.0 vs GTK 4.0 / libadwaita 的差异：</strong></p>
-<table>
-<thead>
-<tr>
-<th>特性</th>
-<th>GTK 3.0 主主题</th>
-<th>GTK 4.0 / libadwaita</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>CSS 规模</td>
-<td>7300+ 行完整主题</td>
-<td>57 行变量映射</td>
-</tr>
-<tr>
-<td>动态变量使用</td>
-<td>丰富（@color7, @primary, @background 等）</td>
-<td>仅映射到 libadwaita named colors</td>
-</tr>
-<tr>
-<td>Backdrop 响应</td>
-<td>完整实现，背景动态变化</td>
-<td>无（libadwaita 自行管理）</td>
-</tr>
-<tr>
-<td>Widget 样式</td>
-<td>完全定制</td>
-<td>仅配色和窗口圆角，其他由 libadwaita 控制</td>
-</tr>
-</tbody>
-</table>
-<p>因此，<strong>GTK3 应用</strong>（如 Thunar、pcmanfm）的动态配色效果远好于 libadwaita 应用。</p>
-<h3 id="55-backdrop">5.5 Backdrop 状态（失焦窗口响应）<a class="headerlink" href="#55-backdrop" title="Permanent link">&para;</a></h3>
-<p>当窗口失去焦点时：</p>
-<div class="language-css highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="p">.</span><span class="nc">background</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-15-2"><a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a><span class="w">  </span><span class="k">background-color</span><span class="p">:</span><span class="w"> </span><span class="o">@</span><span class="k">background</span><span class="p">;</span><span class="w">             </span><span class="c">/* 正常状态：matugen 生成的 RGBA 背景 */</span>
-</span><span id="__span-15-3"><a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a><span class="w">  </span><span class="k">color</span><span class="p">:</span><span class="w"> </span><span class="o">@</span><span class="n">color7</span><span class="p">;</span>
-</span><span id="__span-15-4"><a id="__codelineno-15-4" name="__codelineno-15-4" href="#__codelineno-15-4"></a><span class="w">  </span><span class="k">transition</span><span class="p">:</span><span class="w"> </span><span class="k">background-color</span><span class="w"> </span><span class="mf">0.25</span><span class="kt">s</span><span class="p">;</span><span class="w">        </span><span class="c">/* 0.25 秒过渡动画 */</span>
-</span><span id="__span-15-5"><a id="__codelineno-15-5" name="__codelineno-15-5" href="#__codelineno-15-5"></a><span class="p">}</span>
-</span><span id="__span-15-6"><a id="__codelineno-15-6" name="__codelineno-15-6" href="#__codelineno-15-6"></a>
-</span><span id="__span-15-7"><a id="__codelineno-15-7" name="__codelineno-15-7" href="#__codelineno-15-7"></a><span class="p">.</span><span class="nc">background</span><span class="p">:</span><span class="nd">backdrop</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-15-8"><a id="__codelineno-15-8" name="__codelineno-15-8" href="#__codelineno-15-8"></a><span class="w">  </span><span class="k">background-color</span><span class="p">:</span><span class="w"> </span><span class="o">@</span><span class="n">background_backdrop</span><span class="p">;</span><span class="w">    </span><span class="c">/* 失焦：正常透明度 + 0.1 */</span>
-</span><span id="__span-15-9"><a id="__codelineno-15-9" name="__codelineno-15-9" href="#__codelineno-15-9"></a><span class="p">}</span>
-</span></code></pre></div>
-<p><strong>效果：</strong>
-- 焦点窗口：半透明背景（透明度由 matugen 的 <code>--opacity</code> 控制）
-- 失焦窗口：透明度增加 0.1（深色 0.7→0.8，浅色 0.5→0.6），视觉上变暗/不透明
-- 切换时有 0.25 秒的平滑过渡
-- 文字颜色始终不变，保持可读性
-- Backdrop 透明度不再是固定的 0.8，而是<strong>跟随当前模式自动计算</strong></p>
-<blockquote>
-<p><strong>注意：</strong> 这不是 bug，而是 feature。如果你在使用中看到后面的窗口比当前窗口暗，那就是 backdrop 状态在正常工作。</p>
-</blockquote>
-<h3 id="56">5.6 应用适配<a class="headerlink" href="#56" title="Permanent link">&para;</a></h3>
-<p>主题对以下应用提供了专门的 CSS 适配：</p>
-<p><strong>Chromium / Chrome：</strong>
-- 使用 <code>@background_no_alpha</code> 作为基础背景（Chromium 不支持透明背景）
-- 输入框：<code>alpha(@color7, 0.08)</code> 半透明背景 + <code>alpha(@color7, 0.26)</code> 边框
-- 按钮：<code>@primary_container</code> 背景色</p>
-<p><strong>Firefox：</strong>
-- <code>#MozillaGtkWidget</code> 文字区域使用 <code>@background_no_alpha</code> 背景
-- 选中文字背景使用纯色
-- 输入框和按钮使用动态变量</p>
-<h3 id="57-gtk-inspector">5.7 GTK Inspector 调试方法<a class="headerlink" href="#57-gtk-inspector" title="Permanent link">&para;</a></h3>
-<p>修改主题时使用 GTK Inspector：</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a><span class="c1"># 启动应用并打开 Inspector</span>
-</span><span id="__span-16-2"><a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a><span class="nv">GTK_THEME</span><span class="o">=</span>Materia-dark-trans-compact-wal<span class="w"> </span><span class="nv">GTK_DEBUG</span><span class="o">=</span>interactive<span class="w"> </span>&lt;应用名&gt;
-</span><span id="__span-16-3"><a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a>
-</span><span id="__span-16-4"><a id="__codelineno-16-4" name="__codelineno-16-4" href="#__codelineno-16-4"></a><span class="c1"># 推荐组合：Inspector + 重绘区域高亮</span>
-</span><span id="__span-16-5"><a id="__codelineno-16-5" name="__codelineno-16-5" href="#__codelineno-16-5"></a><span class="nv">GTK_THEME</span><span class="o">=</span>Materia-dark-trans-compact-wal<span class="w"> </span><span class="nv">GTK_DEBUG</span><span class="o">=</span>interactive:updates<span class="w"> </span>&lt;应用名&gt;
-</span></code></pre></div>
-<p>在 Inspector 左上角点击「选择元素」按钮 → 在应用窗口点击目标 widget → 切到 CSS Nodes 选项卡查看该元素的 CSS node 路径和当前匹配的规则 → 编辑 <code>gtk.css</code> → 重启应用查看效果。</p>
+<p>wallpaper.sh 在启动时会 <code>source custom.sh</code>（如果存在），custom.sh 不在仓库中跟踪。</p>
+<ol>
+<li>
+<p><strong><code>matugen.toml</code></strong>：matugen 配置文件，定义所有模板的输入路径和输出路径。目前约 <strong>40+ 条目</strong>，涵盖终端配色、GTK 色值、Rofi 配色、Dunst 配色、swayimg 配色，以及图标 SVG 模板。所有输出路径统一指向 <code>/tmp/wallpaper.sh.d/</code>（Dunst 除外）。</p>
+</li>
+<li>
+<p><strong>壁纸目录</strong>：准备壁纸目录，例如 <code>~/Pictures/wallpaper/cycle/</code>，放入 png/jpg/jpeg/mp4/mkv 文件。</p>
+</li>
+</ol>
 <hr />
-<h2 id="6-swayfx">6. SwayFX 窗口管理器配置<a class="headerlink" href="#6-swayfx" title="Permanent link">&para;</a></h2>
-<h3 id="61">6.1 基本设定<a class="headerlink" href="#61" title="Permanent link">&para;</a></h3>
-<table>
-<thead>
-<tr>
-<th>项目</th>
-<th>值</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Mod 键</td>
-<td><code>Super</code>（Mod4）</td>
-</tr>
-<tr>
-<td>方向键映射</td>
-<td><strong>WASD</strong>（非 HJKL）</td>
-</tr>
-<tr>
-<td>默认终端</td>
-<td><code>alacritty -e fish</code></td>
-</tr>
-<tr>
-<td>文件管理器</td>
-<td><code>pcmanfm</code></td>
-</tr>
-<tr>
-<td>启动器</td>
-<td><code>rofi -show drun</code></td>
-</tr>
-<tr>
-<td>Xwayland</td>
-<td>启用</td>
-</tr>
-<tr>
-<td>窗口边框</td>
-<td>1px pixel（无标题栏）</td>
-</tr>
-<tr>
-<td>间距</td>
-<td>内间距 5px，顶部 0</td>
-</tr>
-<tr>
-<td>光标主题</td>
-<td><code>lingmo-dark</code>，大小 20</td>
-</tr>
-</tbody>
-</table>
-<h3 id="62-swayfx">6.2 SwayFX 视觉效果<a class="headerlink" href="#62-swayfx" title="Permanent link">&para;</a></h3>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>blur: 3 passes, radius 10
-</span><span id="__span-17-2"><a id="__codelineno-17-2" name="__codelineno-17-2" href="#__codelineno-17-2"></a>├─ noise: 0.05
-</span><span id="__span-17-3"><a id="__codelineno-17-3" name="__codelineno-17-3" href="#__codelineno-17-3"></a>├─ brightness: 1
-</span><span id="__span-17-4"><a id="__codelineno-17-4" name="__codelineno-17-4" href="#__codelineno-17-4"></a>├─ contrast: 1.2
-</span><span id="__span-17-5"><a id="__codelineno-17-5" name="__codelineno-17-5" href="#__codelineno-17-5"></a>├─ saturation: 1.1
-</span><span id="__span-17-6"><a id="__codelineno-17-6" name="__codelineno-17-6" href="#__codelineno-17-6"></a>└─ xray: 关闭（全局禁用）
-</span><span id="__span-17-7"><a id="__codelineno-17-7" name="__codelineno-17-7" href="#__codelineno-17-7"></a>
-</span><span id="__span-17-8"><a id="__codelineno-17-8" name="__codelineno-17-8" href="#__codelineno-17-8"></a>动画时长: 250ms
-</span><span id="__span-17-9"><a id="__codelineno-17-9" name="__codelineno-17-9" href="#__codelineno-17-9"></a>圆角: 0（无圆角）
+<h2 id="3">3 · 使用<a class="headerlink" href="#3" title="Permanent link">&para;</a></h2>
+<h3 id="31">3.1 启动<a class="headerlink" href="#31" title="Permanent link">&para;</a></h3>
+<p>Sway 配置中会自动执行 wallpaper.sh：</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>exec ~/Projects/wallpaper/wallpaper.sh ~/Pictures/wallpaper/cycle/
 </span></code></pre></div>
-<p><strong>图层效果（layer_effects）：</strong></p>
-<table>
-<thead>
-<tr>
-<th>图层</th>
-<th>效果</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>waybar</td>
-<td><code>blur_ignore_transparent</code>（透明区域不模糊）</td>
-</tr>
-<tr>
-<td>notifications</td>
-<td><code>blur</code> + <code>blur_ignore_transparent</code> + <code>blur_xray</code></td>
-</tr>
-<tr>
-<td>rofi</td>
-<td><code>blur</code> + <code>xray</code> + <code>shadows</code></td>
-</tr>
-<tr>
-<td>gtk-layer-shell</td>
-<td><code>blur</code> + <code>blur_ignore_transparent</code></td>
-</tr>
-<tr>
-<td>fcitx5</td>
-<td><code>blur</code></td>
-</tr>
-</tbody>
-</table>
-<p><strong>窗口级效果：</strong></p>
-<table>
-<thead>
-<tr>
-<th>窗口</th>
-<th>效果</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>swayimg</td>
-<td><code>blur</code>（图片查看器启用模糊，配合半透明背景）</td>
-</tr>
-<tr>
-<td>firefox</td>
-<td><code>blur off</code> + <code>border none</code>（性能优化）</td>
-</tr>
-<tr>
-<td>游戏/启动器</td>
-<td><code>blur disable</code>（性能优化）</td>
-</tr>
-</tbody>
-</table>
-<h3 id="63">6.3 自启动服务<a class="headerlink" href="#63" title="Permanent link">&para;</a></h3>
-<p>Sway 配置中 <code>exec</code> 启动的后台服务：</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>dbus-update-activation-environment    (D-Bus 环境变量)
-</span><span id="__span-18-2"><a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a>pipewire → pipewire-pulse → wireplumber  (音频栈)
-</span><span id="__span-18-3"><a id="__codelineno-18-3" name="__codelineno-18-3" href="#__codelineno-18-3"></a>fcitx5                                  (输入法)
-</span><span id="__span-18-4"><a id="__codelineno-18-4" name="__codelineno-18-4" href="#__codelineno-18-4"></a>dunst                                   (通知)
-</span><span id="__span-18-5"><a id="__codelineno-18-5" name="__codelineno-18-5" href="#__codelineno-18-5"></a>BatteryMonitorC                         (电池监控 + 自动刷新率)
-</span><span id="__span-18-6"><a id="__codelineno-18-6" name="__codelineno-18-6" href="#__codelineno-18-6"></a>polkit-gnome                            (权限提升代理)
-</span><span id="__span-18-7"><a id="__codelineno-18-7" name="__codelineno-18-7" href="#__codelineno-18-7"></a>gnome-keyring-daemon                    (密钥管理)
-</span><span id="__span-18-8"><a id="__codelineno-18-8" name="__codelineno-18-8" href="#__codelineno-18-8"></a>wallpaper.sh ~/Pictures/wallpaper/cycle/ (壁纸 + 配色初始化)
-</span><span id="__span-18-9"><a id="__codelineno-18-9" name="__codelineno-18-9" href="#__codelineno-18-9"></a>waybar                                  (状态栏，直接在 sway config 中启动)
+<p>这行命令在 Sway 启动时从指定目录随机选一张壁纸，运行 matugen 生成全部配色文件，设置壁纸，然后通过 gsettings 设置 GTK 主题和图标主题。</p>
+<h3 id="32">3.2 换壁纸<a class="headerlink" href="#32" title="Permanent link">&para;</a></h3>
+<p>手动执行即可换壁纸并刷新全部配色：</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="c1"># 深色模式，从目录随机选</span>
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>~/Projects/wallpaper/wallpaper.sh<span class="w"> </span>~/Pictures/wallpaper/cycle/
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>
+</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="c1"># 深色模式，指定图片</span>
+</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a>~/Projects/wallpaper/wallpaper.sh<span class="w"> </span>~/Pictures/wallpaper/specific.png
+</span><span id="__span-7-6"><a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a>
+</span><span id="__span-7-7"><a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a><span class="c1"># 浅色模式</span>
+</span><span id="__span-7-8"><a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a>~/Projects/wallpaper/wallpaper.sh<span class="w"> </span>-l<span class="w"> </span>~/Pictures/wallpaper/cycle/
 </span></code></pre></div>
-<h3 id="64">6.4 窗口规则（部分）<a class="headerlink" href="#64" title="Permanent link">&para;</a></h3>
-<p>SwayFX 配置中定义了大量 per-app 窗口规则：</p>
-<table>
-<thead>
-<tr>
-<th>应用</th>
-<th>规则</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>pavucontrol</td>
-<td>浮动，固定 663×405</td>
-</tr>
-<tr>
-<td>Thunar 对话框</td>
-<td>浮动（重命名/进度/替换）</td>
-</tr>
-<tr>
-<td>QQ 各子窗口</td>
-<td>浮动（图片查看器/文件管理/设置等）</td>
-</tr>
-<tr>
-<td>galculator</td>
-<td>浮动</td>
-</tr>
-<tr>
-<td>swayimg</td>
-<td>浮动 + 启用模糊</td>
-</tr>
-<tr>
-<td><code>.exe</code> 应用</td>
-<td>浮动（Wine/Proton 程序）</td>
-</tr>
-<tr>
-<td>游戏/启动器</td>
-<td>关闭模糊（性能优化）</td>
-</tr>
-<tr>
-<td>firefox</td>
-<td>关闭模糊 + 无边框（性能优化）</td>
-</tr>
-</tbody>
-</table>
+<p>支持的格式：png、jpg、jpeg、mp4、mkv。视频壁纸会先用 ffmpeg 提取一帧用于配色生成，然后用 mpvpaper 播放。</p>
+<h3 id="33-wallpapersh">3.3 wallpaper.sh 工作流程<a class="headerlink" href="#33-wallpapersh" title="Permanent link">&para;</a></h3>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>用户执行 wallpaper.sh &lt;壁纸路径&gt;
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>    │
+</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>    ├── 切换 GTK 主题到 alt（触发热重载，清除旧色缓存）
+</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a>    ├── 清理旧壁纸进程
+</span><span id="__span-8-5"><a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a>    ├── 运行 matugen，一次性生成所有配色文件到 /tmp/wallpaper.sh.d/
+</span><span id="__span-8-6"><a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a>    │     ├── 终端配色（alacritty、foot）
+</span><span id="__span-8-7"><a id="__codelineno-8-7" name="__codelineno-8-7" href="#__codelineno-8-7"></a>    │     ├── GTK 色值 CSS
+</span><span id="__span-8-8"><a id="__codelineno-8-8" name="__codelineno-8-8" href="#__codelineno-8-8"></a>    │     ├── Waybar 色值 CSS
+</span><span id="__span-8-9"><a id="__codelineno-8-9" name="__codelineno-8-9" href="#__codelineno-8-9"></a>    │     ├── Sway 色值
+</span><span id="__span-8-10"><a id="__codelineno-8-10" name="__codelineno-8-10" href="#__codelineno-8-10"></a>    │     ├── Rofi 配色
+</span><span id="__span-8-11"><a id="__codelineno-8-11" name="__codelineno-8-11" href="#__codelineno-8-11"></a>    │     ├── Dunst 配色 → ~/.config/dunst/dunstrc.d/
+</span><span id="__span-8-12"><a id="__codelineno-8-12" name="__codelineno-8-12" href="#__codelineno-8-12"></a>    │     ├── swayimg 配色
+</span><span id="__span-8-13"><a id="__codelineno-8-13" name="__codelineno-8-13" href="#__codelineno-8-13"></a>    │     └── 图标 SVG（~40 个模板）
+</span><span id="__span-8-14"><a id="__codelineno-8-14" name="__codelineno-8-14" href="#__codelineno-8-14"></a>    ├── 设置壁纸（swaybg / mpvpaper）
+</span><span id="__span-8-15"><a id="__codelineno-8-15" name="__codelineno-8-15" href="#__codelineno-8-15"></a>    ├── gsettings 设置 color-scheme（prefer-dark / prefer-light）
+</span><span id="__span-8-16"><a id="__codelineno-8-16" name="__codelineno-8-16" href="#__codelineno-8-16"></a>    ├── gsettings 设置 icon-theme
+</span><span id="__span-8-17"><a id="__codelineno-8-17" name="__codelineno-8-17" href="#__codelineno-8-17"></a>    ├── gsettings 切换 GTK 主题回正式主题（触发热重载，加载新色）
+</span><span id="__span-8-18"><a id="__codelineno-8-18" name="__codelineno-8-18" href="#__codelineno-8-18"></a>    └── 执行 wallpaper-reload.sh（重启 dunst 等需要 reload 的组件）
+</span></code></pre></div>
+<p>alt 主题 ↔ 正式主题的来回切换是 <strong>GTK3 热重载的关键机制</strong>：GTK3 不会在同一个主题名下重新加载 CSS，必须先切到另一个主题再切回来。alt 主题（以及图标的 Fluent-blank）承担的就是这个中间态角色。</p>
 <hr />
-<h2 id="7-alacritty-foot">7. 终端：Alacritty（默认）&amp; foot（备用）<a class="headerlink" href="#7-alacritty-foot" title="Permanent link">&para;</a></h2>
-<h3 id="71-alacritty">7.1 Alacritty 配置<a class="headerlink" href="#71-alacritty" title="Permanent link">&para;</a></h3>
-<p><strong>配置文件：</strong> <code>~/.config/alacritty/alacritty.toml</code></p>
-<div class="language-toml highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a><span class="k">[general]</span>
-</span><span id="__span-19-2"><a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a><span class="n">import</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s2">"~/.cache/wallpaper.sh.d/colors-alacritty.toml"</span><span class="p">]</span><span class="w">  </span><span class="c1"># 动态配色</span>
-</span><span id="__span-19-3"><a id="__codelineno-19-3" name="__codelineno-19-3" href="#__codelineno-19-3"></a><span class="n">live_config_reload</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span><span class="w">  </span><span class="c1"># 配色文件变化时自动重载</span>
-</span><span id="__span-19-4"><a id="__codelineno-19-4" name="__codelineno-19-4" href="#__codelineno-19-4"></a>
-</span><span id="__span-19-5"><a id="__codelineno-19-5" name="__codelineno-19-5" href="#__codelineno-19-5"></a><span class="k">[font]</span>
-</span><span id="__span-19-6"><a id="__codelineno-19-6" name="__codelineno-19-6" href="#__codelineno-19-6"></a><span class="n">normal</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">family</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s2">"SourceCodePro"</span><span class="p">,</span><span class="w"> </span><span class="n">style</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s2">"LightIt"</span><span class="w"> </span><span class="p">}</span>
-</span><span id="__span-19-7"><a id="__codelineno-19-7" name="__codelineno-19-7" href="#__codelineno-19-7"></a><span class="n">bold</span><span class="w">   </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="n">family</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s2">"SourceCodePro"</span><span class="p">,</span><span class="w"> </span><span class="n">style</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s2">"BoldIt"</span><span class="w"> </span><span class="p">}</span>
-</span><span id="__span-19-8"><a id="__codelineno-19-8" name="__codelineno-19-8" href="#__codelineno-19-8"></a>
-</span><span id="__span-19-9"><a id="__codelineno-19-9" name="__codelineno-19-9" href="#__codelineno-19-9"></a><span class="k">[scrolling]</span>
-</span><span id="__span-19-10"><a id="__codelineno-19-10" name="__codelineno-19-10" href="#__codelineno-19-10"></a><span class="n">multiplier</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">3</span>
-</span></code></pre></div>
-<p><strong>配色重载机制：</strong> Alacritty 内建 <code>live_config_reload</code>，当 <code>~/.cache/wallpaper.sh.d/colors-alacritty.toml</code> 被 matugen 重写时，终端配色<strong>即时自动更新</strong>，无需重启。这是整条管线中重载最平滑的环节。</p>
-<h3 id="72-foot">7.2 foot 配置（备用）<a class="headerlink" href="#72-foot" title="Permanent link">&para;</a></h3>
-<p><strong>配置文件：</strong> <code>~/.config/foot/foot.ini</code></p>
-<ul>
-<li>Shell：fish</li>
-<li>字体：Source Code Pro 12，Noto Sans CJK SC 回退</li>
-<li>初始窗口：900×600</li>
-<li>配色：通过 <code>include=~/.cache/wallpaper.sh.d/colors-foot.ini</code> 导入，写入 <code>[colors-dark]</code> 区段</li>
-<li>初始配色主题：<code>initial-color-theme=dark</code></li>
-<li>快捷键：<code>Ctrl+P/N</code> 半页滚动，<code>Ctrl+Shift+O</code> 打开 URL</li>
-</ul>
-<p><strong>配色重载说明：</strong></p>
-<p>foot 的 <code>SIGUSR1</code> / <code>SIGUSR2</code> 信号并<strong>不是</strong>通用的配色热重载——根据 <code>man foot</code>，<code>SIGUSR1</code> 切换到 <code>[colors-dark]</code> 主题，<code>SIGUSR2</code> 切换到 <code>[colors-light]</code> 主题。当 matugen 更新了 <code>colors-foot.ini</code> 文件后，foot 需要<strong>重启才能读取新的配色</strong>。由于 foot 已降为备用终端，且 Alacritty 的文件监控机制可以无缝热重载，这个限制在日常使用中不构成问题。</p>
-<hr />
-<h2 id="8-waybar">8. Waybar 状态栏<a class="headerlink" href="#8-waybar" title="Permanent link">&para;</a></h2>
-<h3 id="81">8.1 配置路径<a class="headerlink" href="#81" title="Permanent link">&para;</a></h3>
-<p>SwayFX 专用的 Waybar 配置不在标准的 <code>~/.config/waybar/</code> 下，而是放在：</p>
-<ul>
-<li>配置：<code>~/.config/sway/waybar_config.jsonc</code></li>
-<li>样式：<code>~/.config/sway/waybar_style.css</code></li>
-</ul>
-<p>启动方式：Waybar 直接在 Sway 配置中通过 <code>exec waybar -c ... -s ...</code> 启动。</p>
-<h3 id="82">8.2 模块布局<a class="headerlink" href="#82" title="Permanent link">&para;</a></h3>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>┌─────────────────────────────────────────────────────────────────────┐
-</span><span id="__span-20-2"><a id="__codelineno-20-2" name="__codelineno-20-2" href="#__codelineno-20-2"></a>│ [工作区] [模式] [暂存区] [窗口标题]     音量|网络|CPU|内存|温度|电源|亮度|电池|时钟|托盘 │
-</span><span id="__span-20-3"><a id="__codelineno-20-3" name="__codelineno-20-3" href="#__codelineno-20-3"></a>└─────────────────────────────────────────────────────────────────────┘
-</span></code></pre></div>
-<ul>
-<li>高度 25px，<code>reload_style_on_change</code> 启用（CSS 文件变化时自动重载样式）</li>
-<li>模块间使用 <code>|</code> 分隔符</li>
-<li>时钟：<code>%H:%M</code>，点击切换为 <code>%Y-%m-%d</code></li>
-<li>音量点击打开 <code>pavucontrol</code>（自动应用 GTK 主题）</li>
-</ul>
-<h3 id="83">8.3 样式特性<a class="headerlink" href="#83" title="Permanent link">&para;</a></h3>
-<div class="language-css highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a><span class="p">@</span><span class="k">import</span><span class="w"> </span><span class="nt">url</span><span class="o">(</span><span class="s2">"/tmp/Materia-dark-trans-compact-wal-color.css"</span><span class="o">)</span><span class="p">;</span>
-</span></code></pre></div>
-<ul>
-<li>字体：FontAwesome + Noto Sans，16px</li>
-<li>左右模块容器：pill 形状（border-radius 20px），matugen 背景色</li>
-<li>工作区：透明背景 + 微弱的 <code>@color4</code> 底色，焦点工作区使用 <code>@primary</code> 色 20% 透明度</li>
-<li>所有模块背景透明（颜色由 pill 容器提供）</li>
-<li>电池 critical 状态：红色闪烁动画</li>
-</ul>
-<p><strong>配色重载方式：</strong> Waybar 的 <code>reload_style_on_change</code> 功能会自动监控 <code>waybar_style.css</code> 的文件变化。由于该 CSS 通过 <code>@import</code> 引用 <code>/tmp/</code> 下的配色文件，当 matugen 更新配色文件后 Waybar 会自动重载样式，无需脚本重启。</p>
-<hr />
-<h2 id="9-rofi">9. Rofi 应用启动器<a class="headerlink" href="#9-rofi" title="Permanent link">&para;</a></h2>
-<h3 id="91">9.1 启动方式<a class="headerlink" href="#91" title="Permanent link">&para;</a></h3>
-<p>Sway 配置中的启动命令：
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>rofi<span class="w"> </span>-show<span class="w"> </span>drun
-</span></code></pre></div>
-快捷键：<code>Super+R</code></p>
-<h3 id="92">9.2 配色架构<a class="headerlink" href="#92" title="Permanent link">&para;</a></h3>
-<p>Rofi 的配色采用<strong>静态配置 + 动态覆盖</strong>的两层结构：</p>
-<p><strong><code>~/.config/rofi/config.rasi</code>（dotfiles 仓库）：</strong></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>* {
-</span><span id="__span-23-2"><a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a>    color-bg: #121212b3;      /* 静态兜底色 */
-</span><span id="__span-23-3"><a id="__codelineno-23-3" name="__codelineno-23-3" href="#__codelineno-23-3"></a>    color-fg: #e5e5e5;
-</span><span id="__span-23-4"><a id="__codelineno-23-4" name="__codelineno-23-4" href="#__codelineno-23-4"></a>    selected-bg: #8ab4f830;
-</span><span id="__span-23-5"><a id="__codelineno-23-5" name="__codelineno-23-5" href="#__codelineno-23-5"></a>}
-</span><span id="__span-23-6"><a id="__codelineno-23-6" name="__codelineno-23-6" href="#__codelineno-23-6"></a>
-</span><span id="__span-23-7"><a id="__codelineno-23-7" name="__codelineno-23-7" href="#__codelineno-23-7"></a>?import "~/.cache/wallpaper.sh.d/rofi-colors.rasinc"  /* 动态覆盖 */
-</span><span id="__span-23-8"><a id="__codelineno-23-8" name="__codelineno-23-8" href="#__codelineno-23-8"></a>
-</span><span id="__span-23-9"><a id="__codelineno-23-9" name="__codelineno-23-9" href="#__codelineno-23-9"></a>/* ... 完整的布局、元素样式定义 ... */
-</span></code></pre></div>
-<p><strong><code>~/.cache/wallpaper.sh.d/rofi-colors.rasinc</code>（matugen 生成）：</strong></p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>* {
-</span><span id="__span-24-2"><a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a>    color-bg: {{colors.background.default.hex_alpha}};
-</span><span id="__span-24-3"><a id="__codelineno-24-3" name="__codelineno-24-3" href="#__codelineno-24-3"></a>    color-fg: {{base16.base07.default.hex}};
-</span><span id="__span-24-4"><a id="__codelineno-24-4" name="__codelineno-24-4" href="#__codelineno-24-4"></a>    selected-bg: {{colors.primary.default.hex}}30;
-</span><span id="__span-24-5"><a id="__codelineno-24-5" name="__codelineno-24-5" href="#__codelineno-24-5"></a>}
-</span></code></pre></div>
-<p><strong>工作原理：</strong>
-1. <code>config.rasi</code> 先定义三个核心色值作为静态兜底（深灰底、浅灰字、蓝色选中）
-2. 通过 <code>?import</code> 引入 matugen 生成的 <code>rofi-colors.rasinc</code>，覆盖这三个色值
-3. <code>?import</code>（注意问号前缀）表示<strong>可选导入</strong>——如果文件不存在不会报错，rofi 使用兜底色值正常工作
-4. matugen 只生成三个色值变量（<code>color-bg</code>、<code>color-fg</code>、<code>selected-bg</code>），布局和样式由 dotfiles 中的静态配置管理</p>
-<p><strong>相比旧方案的改进：</strong> 之前 matugen 生成的是完整的 rofi 配置文件（包含布局），现在拆分为「布局由 dotfiles 管、颜色由 matugen 管」，职责更清晰，修改布局不需要改模板。</p>
-<h3 id="93">9.3 样式细节<a class="headerlink" href="#93" title="Permanent link">&para;</a></h3>
-<ul>
-<li>窗口背景：壁纸色带 alpha 透明</li>
-<li>文字颜色：base16 base07</li>
-<li>选中项：<code>@primary</code> 色 + 30% 透明度</li>
-<li>字体：Source Code Pro 12</li>
-<li>12 行列表 + 滚动条（5px 宽）+ 2em 图标</li>
-</ul>
-<hr />
-<h2 id="10-dunst">10. Dunst 通知守护进程<a class="headerlink" href="#10-dunst" title="Permanent link">&para;</a></h2>
-<h3 id="101">10.1 基本配置<a class="headerlink" href="#101" title="Permanent link">&para;</a></h3>
-<p><strong>配置文件：</strong> <code>~/.config/dunst/dunstrc</code></p>
-<ul>
-<li>宽度：0-400px，高度 0-100px</li>
-<li>位置：右上角，偏移 10,10</li>
-<li>透明度：80%</li>
-<li>边框：1px</li>
-<li>字体：NotoSans 8</li>
-<li>图标主题：Colloid-Pink-Dark</li>
-<li>间距：10px</li>
-</ul>
-<h3 id="102">10.2 动态配色<a class="headerlink" href="#102" title="Permanent link">&para;</a></h3>
-<p>matugen 直接将配色覆盖文件输出到 <code>~/.config/dunst/dunstrc.d/00-look.conf</code>：</p>
-<div class="language-ini highlight"><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a><span class="k">[global]</span>
-</span><span id="__span-25-2"><a id="__codelineno-25-2" name="__codelineno-25-2" href="#__codelineno-25-2"></a><span class="na">background</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"{{colors.background.default.hex_alpha}}"</span>
-</span><span id="__span-25-3"><a id="__codelineno-25-3" name="__codelineno-25-3" href="#__codelineno-25-3"></a><span class="na">foreground</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"{{base16.base07.default.hex_alpha}}"</span>
-</span><span id="__span-25-4"><a id="__codelineno-25-4" name="__codelineno-25-4" href="#__codelineno-25-4"></a>
-</span><span id="__span-25-5"><a id="__codelineno-25-5" name="__codelineno-25-5" href="#__codelineno-25-5"></a><span class="k">[urgency_low]</span>
-</span><span id="__span-25-6"><a id="__codelineno-25-6" name="__codelineno-25-6" href="#__codelineno-25-6"></a><span class="na">frame_color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"{{base16.base00.default.hex_alpha}}"</span>
-</span><span id="__span-25-7"><a id="__codelineno-25-7" name="__codelineno-25-7" href="#__codelineno-25-7"></a>
-</span><span id="__span-25-8"><a id="__codelineno-25-8" name="__codelineno-25-8" href="#__codelineno-25-8"></a><span class="k">[urgency_normal]</span>
-</span><span id="__span-25-9"><a id="__codelineno-25-9" name="__codelineno-25-9" href="#__codelineno-25-9"></a><span class="na">frame_color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">"{{base16.base03.default.hex_alpha}}"</span>
-</span></code></pre></div>
-<p><strong>重载方式：</strong> <code>wallpaper-reload.sh</code> 在换壁纸后自动重启 dunst，使新配色生效。</p>
-<hr />
-<h2 id="11-swayimg">11. swayimg 图片查看器<a class="headerlink" href="#11-swayimg" title="Permanent link">&para;</a></h2>
-<h3 id="111-lua">11.1 Lua 配置<a class="headerlink" href="#111-lua" title="Permanent link">&para;</a></h3>
-<p><strong>配置文件：</strong> <code>~/.config/swayimg/init.lua</code></p>
-<p>swayimg 使用 Lua 脚本进行配置。配色架构与 Rofi 类似——静态兜底 + 动态覆盖：</p>
-<div class="language-lua highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a><span class="c1">-- 静态兜底色</span>
-</span><span id="__span-26-2"><a id="__codelineno-26-2" name="__codelineno-26-2" href="#__codelineno-26-2"></a><span class="nv">bg_color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0xb3121212</span><span class="w">          </span><span class="c1">-- AARRGGBB 格式，深灰半透明</span>
-</span><span id="__span-26-3"><a id="__codelineno-26-3" name="__codelineno-26-3" href="#__codelineno-26-3"></a><span class="nv">fg_color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0xffe5e5e5</span><span class="w">          </span><span class="c1">-- 不透明浅灰</span>
-</span><span id="__span-26-4"><a id="__codelineno-26-4" name="__codelineno-26-4" href="#__codelineno-26-4"></a><span class="nv">accent_color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0xff8ab4f8</span><span class="w">      </span><span class="c1">-- 不透明蓝色</span>
-</span><span id="__span-26-5"><a id="__codelineno-26-5" name="__codelineno-26-5" href="#__codelineno-26-5"></a>
-</span><span id="__span-26-6"><a id="__codelineno-26-6" name="__codelineno-26-6" href="#__codelineno-26-6"></a><span class="c1">-- 动态覆盖：加载 matugen 生成的配色</span>
-</span><span id="__span-26-7"><a id="__codelineno-26-7" name="__codelineno-26-7" href="#__codelineno-26-7"></a><span class="nv">home</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">os.getenv</span><span class="p">(</span><span class="s2">"HOME"</span><span class="p">)</span><span class="w"> </span><span class="ow">or</span><span class="w"> </span><span class="s2">""</span>
-</span><span id="__span-26-8"><a id="__codelineno-26-8" name="__codelineno-26-8" href="#__codelineno-26-8"></a><span class="nv">palette</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">home</span><span class="w"> </span><span class="o">..</span><span class="w"> </span><span class="s2">"/.cache/wallpaper.sh.d/swayimg-colors.lua"</span>
-</span><span id="__span-26-9"><a id="__codelineno-26-9" name="__codelineno-26-9" href="#__codelineno-26-9"></a><span class="nv">existence</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">io.open</span><span class="p">(</span><span class="nv">palette</span><span class="p">,</span><span class="w"> </span><span class="s2">"r"</span><span class="p">)</span>
-</span><span id="__span-26-10"><a id="__codelineno-26-10" name="__codelineno-26-10" href="#__codelineno-26-10"></a><span class="kr">if</span><span class="w"> </span><span class="nv">existence</span><span class="w"> </span><span class="kr">then</span>
-</span><span id="__span-26-11"><a id="__codelineno-26-11" name="__codelineno-26-11" href="#__codelineno-26-11"></a><span class="w">    </span><span class="nv">existence</span><span class="p">:</span><span class="nf">close</span><span class="p">()</span>
-</span><span id="__span-26-12"><a id="__codelineno-26-12" name="__codelineno-26-12" href="#__codelineno-26-12"></a><span class="w">    </span><span class="nb">dofile</span><span class="p">(</span><span class="nv">palette</span><span class="p">)</span>
-</span><span id="__span-26-13"><a id="__codelineno-26-13" name="__codelineno-26-13" href="#__codelineno-26-13"></a><span class="kr">end</span>
-</span><span id="__span-26-14"><a id="__codelineno-26-14" name="__codelineno-26-14" href="#__codelineno-26-14"></a>
-</span><span id="__span-26-15"><a id="__codelineno-26-15" name="__codelineno-26-15" href="#__codelineno-26-15"></a><span class="c1">-- 应用配色</span>
-</span><span id="__span-26-16"><a id="__codelineno-26-16" name="__codelineno-26-16" href="#__codelineno-26-16"></a><span class="nv">swayimg</span><span class="p">.</span><span class="py">viewer</span><span class="p">.</span><span class="nf">set_window_background</span><span class="p">(</span><span class="nv">bg_color</span><span class="p">)</span>
-</span><span id="__span-26-17"><a id="__codelineno-26-17" name="__codelineno-26-17" href="#__codelineno-26-17"></a><span class="nv">swayimg</span><span class="p">.</span><span class="py">gallery</span><span class="p">.</span><span class="py">window_color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">bg_color</span>
-</span><span id="__span-26-18"><a id="__codelineno-26-18" name="__codelineno-26-18" href="#__codelineno-26-18"></a><span class="nv">swayimg</span><span class="p">.</span><span class="py">gallery</span><span class="p">.</span><span class="py">border_color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">accent_color</span>
-</span><span id="__span-26-19"><a id="__codelineno-26-19" name="__codelineno-26-19" href="#__codelineno-26-19"></a><span class="nv">swayimg</span><span class="p">.</span><span class="py">text</span><span class="p">.</span><span class="py">color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">fg_color</span>
-</span><span id="__span-26-20"><a id="__codelineno-26-20" name="__codelineno-26-20" href="#__codelineno-26-20"></a>
-</span><span id="__span-26-21"><a id="__codelineno-26-21" name="__codelineno-26-21" href="#__codelineno-26-21"></a><span class="c1">-- 棋盘背景设为全透明（壁纸直接透出）</span>
-</span><span id="__span-26-22"><a id="__codelineno-26-22" name="__codelineno-26-22" href="#__codelineno-26-22"></a><span class="nv">swayimg</span><span class="p">.</span><span class="py">viewer</span><span class="p">.</span><span class="nf">set_image_chessboard</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00000000</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00000000</span><span class="p">)</span>
-</span></code></pre></div>
-<p><strong>matugen 生成的 <code>swayimg-colors.lua</code>：</strong></p>
-<div class="language-lua highlight"><pre><span></span><code><span id="__span-27-1"><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a><span class="nv">bg_color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x</span><span class="p">{{</span><span class="nv">colors</span><span class="p">.</span><span class="py">background</span><span class="p">.</span><span class="py">default</span><span class="p">.</span><span class="py">alpha_hex_stripped</span><span class="p">}}</span>
-</span><span id="__span-27-2"><a id="__codelineno-27-2" name="__codelineno-27-2" href="#__codelineno-27-2"></a><span class="nv">fg_color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0xff</span><span class="p">{{</span><span class="nv">base16</span><span class="p">.</span><span class="py">base07</span><span class="p">.</span><span class="py">default</span><span class="p">.</span><span class="py">hex_stripped</span><span class="p">}}</span>
-</span><span id="__span-27-3"><a id="__codelineno-27-3" name="__codelineno-27-3" href="#__codelineno-27-3"></a><span class="nv">accent_color</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0xff</span><span class="p">{{</span><span class="nv">colors</span><span class="p">.</span><span class="py">primary</span><span class="p">.</span><span class="py">default</span><span class="p">.</span><span class="py">hex_stripped</span><span class="p">}}</span>
-</span></code></pre></div>
-<h3 id="112">11.2 快捷键<a class="headerlink" href="#112" title="Permanent link">&para;</a></h3>
-<table>
-<thead>
-<tr>
-<th>键</th>
-<th>功能</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>q</code></td>
-<td>退出（图库 / 查看器模式通用）</td>
-</tr>
-<tr>
-<td><code>Return</code></td>
-<td>图库 → 查看器</td>
-</tr>
-<tr>
-<td><code>Escape</code></td>
-<td>查看器 → 图库</td>
-</tr>
-</tbody>
-</table>
-<h3 id="113-swayfx">11.3 SwayFX 集成<a class="headerlink" href="#113-swayfx" title="Permanent link">&para;</a></h3>
-<p>swayimg 窗口在 SwayFX 配置中设为<strong>浮动 + 启用模糊</strong>，配合半透明背景色实现壁纸透过的亚克力效果。</p>
-<h3 id="114">11.4 已知问题：浅色模式背景不透明<a class="headerlink" href="#114" title="Permanent link">&para;</a></h3>
-<p>swayimg 存在一个 <strong>premultiplied alpha bug</strong>：当背景色的 RGB 分量接近纯白时（如浅色模式下的 <code>0x80FEF9EB</code>），窗口背景会显得近乎不透明，失去半透明效果。</p>
-<p><strong>原因：</strong> swayimg 对图片像素正确执行了 premultiplied alpha 转换，但对 <code>bg_color</code> 等 UI 颜色没有做 premultiply 就直接写入 Wayland surface buffer。Wayland 合成器将 buffer 数据视为 premultiplied 格式，导致高 RGB 值的浅色「泄漏」为不透明。深色模式下 RGB 值低，泄漏量小，因此表现正常。</p>
-<p><strong>影响范围：</strong> 仅影响浅色模式（<code>-l</code>）下的 swayimg 窗口背景。深色模式不受影响。</p>
-<hr />
-<h2 id="12">12. 电池监控与自动刷新率切换<a class="headerlink" href="#12" title="Permanent link">&para;</a></h2>
-<h3 id="121-batterymonitorc">12.1 BatteryMonitorC<a class="headerlink" href="#121-batterymonitorc" title="Permanent link">&para;</a></h3>
-<p>一个用 C 编写的轻量级守护进程，在 SwayFX 启动时自动运行。</p>
-<p><strong>功能：</strong>
-- 每秒轮询 <code>/sys/class/power_supply/BAT0/</code> 和 <code>/sys/class/power_supply/ADP1/online</code>
-- <strong>插入 AC 电源</strong> → 自动切换到 144Hz 刷新率 + 发送通知
-- <strong>拔出 AC 电源</strong> → 自动切换到 60Hz 刷新率 + 发送通知
-- <strong>电量低于 20%</strong> → 发送 critical 通知（去重，恢复后重置）</p>
-<p><strong>源码位置：</strong> <code>~/.config/sway/scripts/BattertyMonitor/main.c</code></p>
-<blockquote>
-<p>如果你对预编译二进制不放心，可以自行编译：
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-28-1"><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a><span class="nb">cd</span><span class="w"> </span>~/.config/sway/scripts/BattertyMonitor/
-</span><span id="__span-28-2"><a id="__codelineno-28-2" name="__codelineno-28-2" href="#__codelineno-28-2"></a>gcc<span class="w"> </span>main.c<span class="w"> </span>-o<span class="w"> </span>BatteryMonitorC
-</span></code></pre></div></p>
-</blockquote>
-<hr />
-<h2 id="13-mpd">13. MPD 音乐子系统<a class="headerlink" href="#13-mpd" title="Permanent link">&para;</a></h2>
-<h3 id="131">13.1 架构<a class="headerlink" href="#131" title="Permanent link">&para;</a></h3>
-<p>位于 <code>~/.config/sway/scripts/music/</code> 的独立音乐播放子系统：</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-29-1"><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a>music-init.sh
-</span><span id="__span-29-2"><a id="__codelineno-29-2" name="__codelineno-29-2" href="#__codelineno-29-2"></a>  ├─ 生成 MPD 临时配置（随机端口）
-</span><span id="__span-29-3"><a id="__codelineno-29-3" name="__codelineno-29-3" href="#__codelineno-29-3"></a>  ├─ 启动 MPD 实例
-</span><span id="__span-29-4"><a id="__codelineno-29-4" name="__codelineno-29-4" href="#__codelineno-29-4"></a>  ├─ 启动 mpd-mpris（MPRIS 协议桥接）
-</span><span id="__span-29-5"><a id="__codelineno-29-5" name="__codelineno-29-5" href="#__codelineno-29-5"></a>  └─ 构建全曲目播放列表
-</span><span id="__span-29-6"><a id="__codelineno-29-6" name="__codelineno-29-6" href="#__codelineno-29-6"></a>
-</span><span id="__span-29-7"><a id="__codelineno-29-7" name="__codelineno-29-7" href="#__codelineno-29-7"></a>music-waybar.sh
-</span><span id="__span-29-8"><a id="__codelineno-29-8" name="__codelineno-29-8" href="#__codelineno-29-8"></a>  ├─ 生成底部 Waybar 配置
-</span><span id="__span-29-9"><a id="__codelineno-29-9" name="__codelineno-29-9" href="#__codelineno-29-9"></a>  └─ 启动带音乐控件的 Waybar（上一首/暂停/下一首/当前曲目）
-</span></code></pre></div>
-<h3 id="132">13.2 使用<a class="headerlink" href="#132" title="Permanent link">&para;</a></h3>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-30-1"><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a><span class="c1"># 初始化并启动 MPD</span>
-</span><span id="__span-30-2"><a id="__codelineno-30-2" name="__codelineno-30-2" href="#__codelineno-30-2"></a>~/.config/sway/scripts/music/music-init.sh
-</span><span id="__span-30-3"><a id="__codelineno-30-3" name="__codelineno-30-3" href="#__codelineno-30-3"></a>
-</span><span id="__span-30-4"><a id="__codelineno-30-4" name="__codelineno-30-4" href="#__codelineno-30-4"></a><span class="c1"># 启动音乐控制条（底部 Waybar）</span>
-</span><span id="__span-30-5"><a id="__codelineno-30-5" name="__codelineno-30-5" href="#__codelineno-30-5"></a>~/.config/sway/scripts/music/music-waybar.sh
-</span></code></pre></div>
-<hr />
-<h2 id="14">14. 其他组件<a class="headerlink" href="#14" title="Permanent link">&para;</a></h2>
-<h3 id="141-fish-shell">14.1 Fish Shell<a class="headerlink" href="#141-fish-shell" title="Permanent link">&para;</a></h3>
-<ul>
-<li>启动时运行 <code>fastfetch</code></li>
-<li><code>Ctrl+Backspace</code> 删除前一个词</li>
-<li>集成 micromamba 环境管理</li>
-</ul>
-<hr />
-<h2 id="15">15. 快捷键速查表<a class="headerlink" href="#15" title="Permanent link">&para;</a></h2>
-<h3 id="_6">窗口管理<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h3>
+<h2 id="4">4 · 组件配置详解<a class="headerlink" href="#4" title="Permanent link">&para;</a></h2>
+<h3 id="41-swayfx">4.1 SwayFX<a class="headerlink" href="#41-swayfx" title="Permanent link">&para;</a></h3>
+<p><strong>窗口布局</strong>：
+- <code>gaps inner 1</code> — 窗口之间间距 1px
+- <code>gaps bottom/left/right 4</code> — 窗口与屏幕边缘间距 4px（加上 inner 的 1px，实际距屏 5px）
+- <code>default_border pixel 0</code> — 无窗口边框
+- <code>default_floating_border pixel 0</code> — 浮动窗口也无边框</p>
+<p><strong>视觉效果</strong>（<code>swayfx_config</code>）：
+- 模糊：<code>blur_passes 3</code>、<code>blur_radius 10</code>
+- 动画：<code>animation_duration_ms 250</code>
+- 圆角：<code>corner_radius 0</code>（直角）
+- 特定层效果：rofi 启用 blur + shadows，通知层启用 blur + xray，Firefox 禁用 blur</p>
+<p><strong>锁屏</strong>：<code>$mod+l</code> → gtklock</p>
+<p><strong>常用快捷键</strong>：</p>
 <table>
 <thead>
 <tr>
@@ -2918,251 +1682,205 @@
 </thead>
 <tbody>
 <tr>
-<td><code>Super+Return</code></td>
-<td>打开 Alacritty 终端</td>
+<td><code>$mod+Return</code></td>
+<td>打开 Alacritty（fish）</td>
 </tr>
 <tr>
-<td><code>Super+Shift+Return</code></td>
-<td>打开浮动终端</td>
+<td><code>$mod+Shift+Return</code></td>
+<td>打开浮动 Alacritty</td>
 </tr>
 <tr>
-<td><code>Super+E</code></td>
-<td>打开文件管理器（pcmanfm）</td>
+<td><code>$mod+r</code></td>
+<td>Rofi 启动器</td>
 </tr>
 <tr>
-<td><code>Super+R</code></td>
-<td>Rofi 应用启动器</td>
+<td><code>$mod+e</code></td>
+<td>PCManFM 文件管理器</td>
 </tr>
 <tr>
-<td><code>Super+Q</code></td>
-<td>关闭当前窗口</td>
+<td><code>$mod+q</code></td>
+<td>关闭窗口</td>
 </tr>
 <tr>
-<td><code>Super+F11</code></td>
-<td>全屏切换</td>
+<td><code>$mod+l</code></td>
+<td>锁屏（gtklock）</td>
 </tr>
 <tr>
-<td><code>Super+Space</code></td>
-<td>浮动/平铺切换</td>
+<td><code>$mod+b</code></td>
+<td>切换 Waybar 可见性</td>
 </tr>
 <tr>
-<td><code>Super+L</code></td>
-<td>锁屏</td>
-</tr>
-<tr>
-<td><code>Super+M</code></td>
-<td>退出 SwayFX（需确认）</td>
-</tr>
-</tbody>
-</table>
-<h3 id="wasd">焦点与移动（WASD）<a class="headerlink" href="#wasd" title="Permanent link">&para;</a></h3>
-<table>
-<thead>
-<tr>
-<th>快捷键</th>
-<th>功能</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>Super+W/A/S/D</code></td>
-<td>切换焦点（上/左/下/右）</td>
-</tr>
-<tr>
-<td><code>Super+Shift+W/A/S/D</code></td>
-<td>移动窗口</td>
-</tr>
-<tr>
-<td><code>Super+Z</code> → <code>W/A/S/D</code></td>
-<td>进入 resize 模式后调整大小</td>
-</tr>
-</tbody>
-</table>
-<h3 id="_7">工作区<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h3>
-<table>
-<thead>
-<tr>
-<th>快捷键</th>
-<th>功能</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>Super+1~0</code></td>
-<td>切换到工作区 1-10</td>
-</tr>
-<tr>
-<td><code>Super+Shift+1~0</code></td>
-<td>将窗口移到工作区 1-10</td>
-</tr>
-<tr>
-<td><code>Super+Tab</code></td>
-<td>下一个工作区</td>
-</tr>
-<tr>
-<td><code>Super+Shift+Tab</code></td>
-<td>上一个工作区</td>
-</tr>
-<tr>
-<td><code>Super+Shift+/</code></td>
-<td>移到暂存区</td>
-</tr>
-<tr>
-<td><code>Super+/</code></td>
-<td>显示暂存区</td>
-</tr>
-</tbody>
-</table>
-<h3 id="_8">媒体与亮度<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h3>
-<table>
-<thead>
-<tr>
-<th>快捷键</th>
-<th>功能</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>XF86AudioPlay/Prev/Next</code></td>
-<td>playerctl 控制</td>
-</tr>
-<tr>
-<td><code>XF86AudioRaiseVolume/Lower/Mute</code></td>
-<td>wpctl 控制</td>
-</tr>
-<tr>
-<td><code>XF86MonBrightnessUp/Down</code></td>
-<td>brightnessctl 控制</td>
-</tr>
-</tbody>
-</table>
-<h3 id="_9">截图<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h3>
-<table>
-<thead>
-<tr>
-<th>快捷键</th>
-<th>功能</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>Super+P</code></td>
+<td><code>$mod+p</code></td>
 <td>全屏截图</td>
 </tr>
 <tr>
-<td><code>Super+Shift+P</code></td>
-<td>活动窗口截图</td>
+<td><code>$mod+Shift+p</code></td>
+<td>区域截图（脚本）</td>
 </tr>
 <tr>
-<td><code>Super+Ctrl+P</code></td>
-<td>区域截图</td>
+<td><code>$mod+Ctrl+p</code></td>
+<td>slurp 选区截图</td>
 </tr>
 <tr>
-<td><code>Print</code></td>
-<td>全屏截图到剪贴板</td>
+<td><code>$mod+wasd</code></td>
+<td>焦点移动</td>
+</tr>
+<tr>
+<td><code>$mod+Shift+wasd</code></td>
+<td>窗口移动</td>
+</tr>
+<tr>
+<td><code>$mod+z</code></td>
+<td>进入 resize 模式</td>
 </tr>
 </tbody>
 </table>
-<h3 id="_10">配置编辑<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h3>
+<h3 id="42-waybar">4.2 Waybar<a class="headerlink" href="#42-waybar" title="Permanent link">&para;</a></h3>
+<p><strong>配置文件</strong>：<code>sway/waybar_config_material_symbols_sim.jsonc</code></p>
+<p><strong>布局</strong>：</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>[左侧]  workspaces | mode | scratchpad | window
+</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a>[右侧]  cpu  memory  sound  network  power-profiles  battery  tray  time
+</span></code></pre></div>
+<ul>
+<li>cpu 和 memory 带文本数据</li>
+<li>time 是文本</li>
+<li>其余模块为 icon-only</li>
+<li>图标字体通过 pango markup（<code>&lt;span&gt;</code>）指定为 <strong>Material Symbols</strong></li>
+</ul>
+<p><strong>样式</strong>（<code>sway/waybar_style.css</code>）：
+- 直角一体化条
+- 距屏幕边缘 5px（<code>margin-top: 5px; margin-left/right: 5px</code>）
+- 距窗口 1px（由 sway gaps 控制）
+- 背景色 <code>@background</code>（来自 matugen 色值）
+- <strong>空工作区时 opacity 变为 0</strong>（<code>window#waybar.empty { opacity: 0; }</code>）
+- 托盘区域有圆角背景（<code>border-radius: 20px</code>）
+- 当前工作区指示器为顶部 3px 横线（<code>box-shadow: inset 0 3px 0 0 @primary</code>）
+- 配色通过 <code>@import url("/tmp/wallpaper.sh.d/Materia-dark-trans-compact-wal-color.css")</code> 引入</p>
+<h3 id="43-gtk-materia-dark-trans-compact-wal">4.3 GTK 主题（Materia-dark-trans-compact-wal）<a class="headerlink" href="#43-gtk-materia-dark-trans-compact-wal" title="Permanent link">&para;</a></h3>
+<p><strong>设计</strong>：Material Design 风格，透明背景，紧凑间距，动态配色。</p>
+<p><strong>GTK3</strong>（<code>/usr/share/themes/M-d-t-c-w/gtk-3.0/gtk.css</code>）：
+- 内嵌 <code>colors-fallback.css</code> 提供默认色值
+- <code>@import url("/tmp/wallpaper.sh.d/Materia-dark-trans-compact-wal-color.css")</code> 引入 matugen 色值（覆盖 fallback）
+- 文本色使用 <code>@on_surface</code>（Material You 语义色）
+- 支持 <code>:backdrop</code> 状态渐变（<code>transition: background-color 0.25s</code>）</p>
+<p><strong>GTK4</strong>（<code>/usr/share/M-d-t-c-w/gtk-4.0/gtk.css</code>）：
+- 结构与 GTK3 类似，使用同一套色值变量
+- 文本色同样使用 <code>@on_surface</code></p>
+<p><strong>libadwaita</strong>（<code>~/.config/gtk-4.0/gtk.css</code> → 链接到仓库的 <code>libadwaita.css</code>）：
+- 将 matugen 色板映射到 libadwaita 语义变量
+- <code>--window-radius: 0px</code>（直角窗口）
+- 透明背景 + backdrop 渐变
+- popover 背景 <code>alpha(@background_no_alpha, 0.9)</code></p>
+<p><strong>alt 主题</strong>：GTK3 和 GTK4 均有 alt 变体，用于热重载中间态。</p>
+<h3 id="44-fluent-matugen">4.4 图标主题（Fluent-*-matugen）<a class="headerlink" href="#44-fluent-matugen" title="Permanent link">&para;</a></h3>
+<p>基于 Fluent 图标主题，将文件夹等 places 类图标的主题色（原 <code>#198ee6</code>）替换为 matugen 生成的 Material You 主色。</p>
+<ul>
+<li><strong>Fluent-dark-matugen</strong>：深色模式图标</li>
+<li><strong>Fluent-light-matugen</strong>：浅色模式图标（主题色部分与 dark 共享同一份生成产物）</li>
+<li><strong>Fluent-blank</strong>：主题色替换为 <code>#00000000</code>（透明），用于热重载中间态</li>
+</ul>
+<p>matugen 生成的 SVG 输出到 <code>/tmp/wallpaper.sh.d/Fluent-dark-matugen/</code>，图标目录中的 symlink 指向此处。约 40 多个图标模板参与动态配色。</p>
+<h3 id="45">4.5 终端<a class="headerlink" href="#45" title="Permanent link">&para;</a></h3>
+<p><strong>Alacritty</strong>（默认终端）：
+- 配色：<code>import = ["/tmp/wallpaper.sh.d/colors-alacritty.toml"]</code>
+- <code>live_config_reload = true</code></p>
+<p><strong>foot</strong>（备用终端）：
+- 配色：<code>include=/tmp/wallpaper.sh.d/colors-foot.ini</code></p>
+<h3 id="46-rofi">4.6 Rofi<a class="headerlink" href="#46-rofi" title="Permanent link">&para;</a></h3>
+<ul>
+<li>配色：<code>@import "/tmp/wallpaper.sh.d/rofi-colors.rasinc"</code></li>
+<li>内嵌 fallback 色值（<code>color-bg</code>、<code>color-fg</code>、<code>selected-bg</code>）</li>
+<li>字体：Source Code Pro 12</li>
+<li>单列 12 行，带滚动条</li>
+</ul>
+<h3 id="47-dunst">4.7 Dunst<a class="headerlink" href="#47-dunst" title="Permanent link">&para;</a></h3>
+<ul>
+<li>配色文件直出到 <code>~/.config/dunst/dunstrc.d/00-look.conf</code></li>
+<li>wallpaper-reload.sh 会在换壁纸后重启 dunst 以加载新配色</li>
+</ul>
+<h3 id="48-swayimg">4.8 swayimg<a class="headerlink" href="#48-swayimg" title="Permanent link">&para;</a></h3>
+<ul>
+<li>配色：<code>palette = "/tmp/wallpaper.sh.d/swayimg-colors.lua"</code></li>
+<li>内嵌 fallback 色值（<code>bg_color</code>、<code>fg_color</code>、<code>accent_color</code>）</li>
+</ul>
+<hr />
+<h2 id="5">5 · 已知硬编码<a class="headerlink" href="#5" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
-<th>快捷键</th>
-<th>功能</th>
+<th>位置</th>
+<th>内容</th>
+<th>说明</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>Super+B</code></td>
-<td>隐藏/显示 Waybar</td>
+<td><code>wallpaper.sh</code></td>
+<td><code>mpvpaper ... eDP-1</code></td>
+<td>视频壁纸输出固定为 eDP-1，多显示器需修改</td>
 </tr>
 <tr>
-<td><code>Super+Shift+B</code></td>
-<td>重载 Waybar</td>
+<td><code>sway/config</code></td>
+<td><code>output eDP-1 scale 1</code></td>
+<td>显示器配置固定为 eDP-1</td>
 </tr>
 <tr>
-<td><code>Super+I</code></td>
-<td>编辑 Sway 主配置</td>
-</tr>
-<tr>
-<td><code>Super+Shift+I</code></td>
-<td>编辑 SwayFX 配置</td>
+<td><code>sway/config</code></td>
+<td><code>seat seat0 xcursor_theme lingmo-dark 20</code></td>
+<td>光标主题硬编码</td>
 </tr>
 </tbody>
 </table>
 <hr />
-<h2 id="16">16. 已弃用组件说明<a class="headerlink" href="#16" title="Permanent link">&para;</a></h2>
-<p>以下组件的配置文件可能仍保留在仓库中，但<strong>已弃用，不再使用</strong>：</p>
-<h3 id="wobwayland-overlay-bar">WOB（Wayland Overlay Bar）<a class="headerlink" href="#wobwayland-overlay-bar" title="Permanent link">&para;</a></h3>
-<ul>
-<li><strong>状态：</strong> 已弃用</li>
-<li><strong>说明：</strong> wob 的 <code>exec</code> 已在 Sway 配置中注释掉。音量/亮度快捷键中的 <code>wobpipe</code> 写入命令仍然残留在配置中，但因为 wob 进程不再启动，这些命令不会有可见效果（wpctl/brightnessctl 本身仍然正常工作）。</li>
-</ul>
-<h3 id="evernight-gif">桌面宠物 &amp; Evernight GIF 特效<a class="headerlink" href="#evernight-gif" title="Permanent link">&para;</a></h3>
-<ul>
-<li><strong>状态：</strong> 已弃用并删除</li>
-<li><strong>说明：</strong> 之前用于在桌面显示 GIF 特效的 <code>swayimg/evernight</code> 脚本和桌面宠物（PPet3、bongo-cat）的窗口规则已从仓库中删除。swayimg 现在仅作为通用图片查看器使用。</li>
-</ul>
-<h3 id="wofi">wofi<a class="headerlink" href="#wofi" title="Permanent link">&para;</a></h3>
-<ul>
-<li><strong>状态：</strong> 已弃用</li>
-<li><strong>文件：</strong> <code>wofi/config</code>、<code>wofi/style.css</code></li>
-<li><strong>替代：</strong> Rofi（<code>rofi-wayland</code>）</li>
-<li><strong>说明：</strong> wofi 的配置和 Catppuccin Macchiato 主题仍在仓库中但不再维护。</li>
-</ul>
-<h3 id="swaylock">swaylock<a class="headerlink" href="#swaylock" title="Permanent link">&para;</a></h3>
-<ul>
-<li><strong>状态：</strong> 已弃用</li>
-<li><strong>文件：</strong> <code>sway/swaylock</code></li>
-<li><strong>说明：</strong> swaylock 配置仍在仓库中但不再作为默认锁屏方案维护。配置指向固定壁纸 <code>StelleResized.png</code>，不与动态壁纸联动。</li>
-</ul>
-<h3 id="foot">foot（作为默认终端）<a class="headerlink" href="#foot" title="Permanent link">&para;</a></h3>
-<ul>
-<li><strong>状态：</strong> 降级为备用终端</li>
-<li><strong>文件：</strong> <code>foot/foot.ini</code></li>
-<li><strong>替代：</strong> Alacritty</li>
-<li><strong>说明：</strong> foot 的配置仍然完整可用，matugen 仍然会为 foot 生成配色文件。如果你更喜欢 foot，只需修改 Sway 配置中的 <code>$term</code> 变量。注意 foot 不支持配色文件变化时的自动热重载（需重启终端），而 Alacritty 支持。</li>
-</ul>
-<h3 id="hyprland">Hyprland 配置<a class="headerlink" href="#hyprland" title="Permanent link">&para;</a></h3>
-<ul>
-<li><strong>状态：</strong> 不再维护</li>
-<li><strong>文件：</strong> <code>hypr/hypr.conf</code></li>
-<li><strong>说明：</strong> 旧格式的 Hyprland 配置，使用 dmenu 和 kitty，不与当前配色系统联动。</li>
-</ul>
-<h3 id="thefuck">thefuck<a class="headerlink" href="#thefuck" title="Permanent link">&para;</a></h3>
-<ul>
-<li><strong>状态：</strong> 已移除</li>
-<li><strong>说明：</strong> 终端命令纠错工具 <code>thefuck</code> 已从 Fish 配置中移除。</li>
-</ul>
-<hr />
-<h2 id="17">17. 常见问题 / 需要手动修改的地方<a class="headerlink" href="#17" title="Permanent link">&para;</a></h2>
-<h3 id="171">17.1 视频壁纸显示器名称<a class="headerlink" href="#171" title="Permanent link">&para;</a></h3>
-<p>wallpaper.sh 中 <code>mpvpaper</code> 的输出显示器硬编码为 <code>eDP-1</code>（笔记本内置屏幕）。如果你使用外接显示器，需要修改：</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-31-1"><a id="__codelineno-31-1" name="__codelineno-31-1" href="#__codelineno-31-1"></a><span class="c1"># wallpaper.sh 中找到这行</span>
-</span><span id="__span-31-2"><a id="__codelineno-31-2" name="__codelineno-31-2" href="#__codelineno-31-2"></a>mpvpaper<span class="w"> </span>-o<span class="w"> </span><span class="s1">'--loop'</span><span class="w"> </span>eDP-1<span class="w"> </span><span class="s2">"</span><span class="nv">$wallpaper</span><span class="s2">"</span><span class="w"> </span>-f
-</span><span id="__span-31-3"><a id="__codelineno-31-3" name="__codelineno-31-3" href="#__codelineno-31-3"></a><span class="c1"># 改为你的显示器名称，例如</span>
-</span><span id="__span-31-4"><a id="__codelineno-31-4" name="__codelineno-31-4" href="#__codelineno-31-4"></a>mpvpaper<span class="w"> </span>-o<span class="w"> </span><span class="s1">'--loop'</span><span class="w"> </span>HDMI-A-1<span class="w"> </span><span class="s2">"</span><span class="nv">$wallpaper</span><span class="s2">"</span><span class="w"> </span>-f
+<h2 id="6">6 · 架构图<a class="headerlink" href="#6" title="Permanent link">&para;</a></h2>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>~/Pictures/wallpaper/
+</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>        │
+</span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a>        ▼
+</span><span id="__span-10-4"><a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a>  wallpaper.sh ──── custom.sh（图标主题名、透明度等覆盖）
+</span><span id="__span-10-5"><a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a>        │
+</span><span id="__span-10-6"><a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a>        ├── matugen image &lt;壁纸&gt; --config matugen.toml
+</span><span id="__span-10-7"><a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a>        │        │
+</span><span id="__span-10-8"><a id="__codelineno-10-8" name="__codelineno-10-8" href="#__codelineno-10-8"></a>        │        ▼
+</span><span id="__span-10-9"><a id="__codelineno-10-9" name="__codelineno-10-9" href="#__codelineno-10-9"></a>        │   /tmp/wallpaper.sh.d/
+</span><span id="__span-10-10"><a id="__codelineno-10-10" name="__codelineno-10-10" href="#__codelineno-10-10"></a>        │        ├── colors-alacritty.toml ←── alacritty import
+</span><span id="__span-10-11"><a id="__codelineno-10-11" name="__codelineno-10-11" href="#__codelineno-10-11"></a>        │        ├── colors-foot.ini ←──────── foot include
+</span><span id="__span-10-12"><a id="__codelineno-10-12" name="__codelineno-10-12" href="#__codelineno-10-12"></a>        │        ├── Materia-dark-trans-compact-wal-color.css
+</span><span id="__span-10-13"><a id="__codelineno-10-13" name="__codelineno-10-13" href="#__codelineno-10-13"></a>        │        │       ↑           ↑            ↑
+</span><span id="__span-10-14"><a id="__codelineno-10-14" name="__codelineno-10-14" href="#__codelineno-10-14"></a>        │        │    GTK3 css    GTK4 css    waybar css
+</span><span id="__span-10-15"><a id="__codelineno-10-15" name="__codelineno-10-15" href="#__codelineno-10-15"></a>        │        │                            libadwaita.css
+</span><span id="__span-10-16"><a id="__codelineno-10-16" name="__codelineno-10-16" href="#__codelineno-10-16"></a>        │        ├── colors-sway ←───────────── sway include
+</span><span id="__span-10-17"><a id="__codelineno-10-17" name="__codelineno-10-17" href="#__codelineno-10-17"></a>        │        ├── rofi-colors.rasinc ←────── rofi @import
+</span><span id="__span-10-18"><a id="__codelineno-10-18" name="__codelineno-10-18" href="#__codelineno-10-18"></a>        │        ├── swayimg-colors.lua ←────── swayimg palette
+</span><span id="__span-10-19"><a id="__codelineno-10-19" name="__codelineno-10-19" href="#__codelineno-10-19"></a>        │        └── Fluent-dark-matugen/
+</span><span id="__span-10-20"><a id="__codelineno-10-20" name="__codelineno-10-20" href="#__codelineno-10-20"></a>        │                ├── folder.svg
+</span><span id="__span-10-21"><a id="__codelineno-10-21" name="__codelineno-10-21" href="#__codelineno-10-21"></a>        │                ├── folder-open.svg
+</span><span id="__span-10-22"><a id="__codelineno-10-22" name="__codelineno-10-22" href="#__codelineno-10-22"></a>        │                └── ...（~40 个生成 SVG）
+</span><span id="__span-10-23"><a id="__codelineno-10-23" name="__codelineno-10-23" href="#__codelineno-10-23"></a>        │                      ↑
+</span><span id="__span-10-24"><a id="__codelineno-10-24" name="__codelineno-10-24" href="#__codelineno-10-24"></a>        │             /usr/share/icons/Fluent-*-matugen/
+</span><span id="__span-10-25"><a id="__codelineno-10-25" name="__codelineno-10-25" href="#__codelineno-10-25"></a>        │                scalable/places/ 下的 symlink
+</span><span id="__span-10-26"><a id="__codelineno-10-26" name="__codelineno-10-26" href="#__codelineno-10-26"></a>        │
+</span><span id="__span-10-27"><a id="__codelineno-10-27" name="__codelineno-10-27" href="#__codelineno-10-27"></a>        ├── ~/.config/dunst/dunstrc.d/00-look.conf ←── dunst 直出
+</span><span id="__span-10-28"><a id="__codelineno-10-28" name="__codelineno-10-28" href="#__codelineno-10-28"></a>        │
+</span><span id="__span-10-29"><a id="__codelineno-10-29" name="__codelineno-10-29" href="#__codelineno-10-29"></a>        ├── gsettings set gtk-theme / icon-theme / color-scheme
+</span><span id="__span-10-30"><a id="__codelineno-10-30" name="__codelineno-10-30" href="#__codelineno-10-30"></a>        │
+</span><span id="__span-10-31"><a id="__codelineno-10-31" name="__codelineno-10-31" href="#__codelineno-10-31"></a>        └── wallpaper-reload.sh（重启 dunst 等）
 </span></code></pre></div>
-<p>查看显示器名称：<code>swaymsg -t get_outputs | jq '.[].name'</code></p>
-<h3 id="172-colors-sway">17.2 colors-sway 中的硬编码壁纸路径<a class="headerlink" href="#172-colors-sway" title="Permanent link">&para;</a></h3>
-<p><code>wallpaper.sh/templates/colors-sway</code> 模板中有一行硬编码的壁纸路径：</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-32-1"><a id="__codelineno-32-1" name="__codelineno-32-1" href="#__codelineno-32-1"></a>set $wallpaper /home/Yulliil/Pictures/wallpaper/cycle/120365058_p0_resized.png
-</span></code></pre></div>
-<p>这是作者的个人路径，不会动态更新为你当前使用的壁纸。如果你的 Sway 配置依赖 <code>$wallpaper</code> 变量来设置壁纸背景，需要修改这行为你自己的路径，或者将其改为动态生成（目前壁纸设置是由 wallpaper.sh 直接调用 swaybg 完成的，不依赖这个变量）。</p>
-<h3 id="173">17.3 电池监控的硬件路径<a class="headerlink" href="#173" title="Permanent link">&para;</a></h3>
-<p>BatteryMonitorC 读取的硬件路径：
-- 电池：<code>/sys/class/power_supply/BAT0/</code>
-- AC 适配器：<code>/sys/class/power_supply/ADP1/</code></p>
-<p>不同硬件上这些路径可能不同（如 <code>BAT1</code>、<code>AC0</code>）。请检查 <code>ls /sys/class/power_supply/</code> 并修改源码后重新编译。</p>
-<h3 id="174">17.4 刷新率切换<a class="headerlink" href="#174" title="Permanent link">&para;</a></h3>
-<p>BatteryMonitorC 默认在 AC 电源插入时切换到 144Hz，拔出时切换到 60Hz。如果你的屏幕不支持 144Hz，需要修改源码中的刷新率值。</p>
-<h3 id="175-tmp-gtk">17.5 /tmp 下的 GTK 配色文件<a class="headerlink" href="#175-tmp-gtk" title="Permanent link">&para;</a></h3>
-<p>GTK 配色文件生成到 <code>/tmp/</code>，该目录在重启后会被清空。因此每次开机后 wallpaper.sh 需要运行一次来重新生成配色文件。在 Sway 配置中已通过 <code>exec wallpaper.sh</code> 处理了这个问题。即使 <code>/tmp/</code> 下的文件不存在，GTK 主题也能正常工作——会使用 <code>colors-fallback.css</code> 提供的静态兜底配色。</p>
-<h3 id="176-swayimg">17.6 swayimg 浅色模式背景<a class="headerlink" href="#176-swayimg" title="Permanent link">&para;</a></h3>
-<p>由于 swayimg 的 premultiplied alpha bug（见 §11.4），浅色模式下 swayimg 的半透明背景效果不佳。在该 bug 被上游修复之前，浅色模式下 swayimg 窗口背景会显得比预期更不透明。</p>
 <hr />
-<p><em>最后更新：2026-08-17</em>
-<em>基于 dotfiles commit 32、wallpaper.sh commit 19、GTK 主题 commit 27</em></p>
+<h2 id="7-faq">7 · FAQ<a class="headerlink" href="#7-faq" title="Permanent link">&para;</a></h2>
+<p><strong>Q: 重启后配色消失？</strong>
+A: 正常。<code>/tmp</code> 下的产物在重启后被清除。Sway 启动时 wallpaper.sh 会自动运行，重新生成所有产物。在 wallpaper.sh 运行完成之前，各组件使用内嵌的 fallback 色值。</p>
+<p><strong>Q: 图标显示为默认 hicolor？</strong>
+A: 同上。图标 symlink 指向 <code>/tmp</code> 下的生成产物，重启后 symlink 悬空，图标 fallback 到 hicolor。wallpaper.sh 运行后恢复。</p>
+<p><strong>Q: 如何切换浅色模式？</strong>
+A: <code>wallpaper.sh -l &lt;壁纸路径&gt;</code>。会切换 <code>color-scheme</code> 为 <code>prefer-light</code>，图标主题切为 <code>Fluent-light-matugen</code>，透明度从 0.7 调整为 0.5。</p>
+<p><strong>Q: GTK 应用没有跟着变色？</strong>
+A: 检查 alt 主题是否安装。wallpaper.sh 通过 <code>gsettings set gtk-theme</code> 在正式主题和 alt 主题之间切换来触发 GTK3 热重载。如果 alt 主题缺失，切换不会生效。</p>
+<p><strong>Q: libadwaita 应用没有跟着变色？</strong>
+A: 检查 <code>~/.config/gtk-4.0/gtk.css</code> 是否正确链接到仓库的 <code>libadwaita.css</code>。</p>
+<p><strong>Q: 视频壁纸不工作？</strong>
+A: 需要 mpvpaper 和 ffmpeg。视频壁纸目前硬编码输出到 eDP-1，如果你的显示器标识不同需要修改 wallpaper.sh。</p>
+<p><strong>Q: Waybar 看不见？</strong>
+A: 当前工作区没有窗口时 Waybar 会 opacity 变为 0（设计如此）。打开一个窗口即可显示。也可以用 <code>$mod+b</code> 手动切换显示。</p>
 
 
 
