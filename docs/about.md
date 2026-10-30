@@ -13,9 +13,7 @@ comments: true
 
 <!-- more -->
 
-也可以叫我**犹离**唔，另有一个名字 Yulljie<del>（经常会被看成 Yulijie 的说）</del>，在本站使用 Yulliil~但是由于博客的评论仓库是在 GitHub 上，因此评论会显示 Yulljie<del>（坏</del>。
-
-在本站的头像截取自**《溶けきれない背景》**[^1]的专辑封面，是 [si](https://x.com/wooupp) 大大画的，<del>因为非常喜欢就擅自拿来作头像了，</del>另外音乐也非常好听！！
+也可以叫我**犹离**唔。在本站的头像截取自**《溶けきれない背景》**[^1]的专辑封面，是 [si](https://x.com/wooupp) 大大画的，<del>因为非常喜欢就擅自拿来作头像了，</del>另外音乐也非常好听！！
 
 个人电脑上目前运行着 [Artix Linux](https://https://artixlinux.org/)<del>（并非讨厌 systemd！）</del>，使用 [SwayFX](https://github.com/WillPower3309/swayfx) 作为窗口管理器，使用自己的一套简<del>陋</del>单配置，参见 [Codeberg](https://codeberg.org/Yulliil/My_Artix_Configuration)，此仓库更新频率较低，主要还是自己存着用。
 
@@ -29,7 +27,7 @@ comments: true
 
 本站使用 [MaterialX for MkDocs](https://jaywhj.github.io/mkdocs-materialx/index.html) 生成[^2]，虽然 MkDocs 不适合拿来做博客，但是 Yulliil 只用过这一个，懒得去学 Hexo 和 Hugo 等更适合的博客框架了（笑），MaterialX for MkDocs 提供的博客插件暂时够用，不过说不定未来会考虑迁移？
 
-本站托管于 GitHub，使用 GitHub Pages 和 GitHub Actions 部署，仓库[见此](https://github.com/Yulljie/blog)，评论系统使用 [giscus](https://giscus.app)，logo 使用 [Inkscape](https://inkscape.org/) 制作。
+本站托管于 GitHub，使用 GitHub Pages 和 GitHub Actions 部署，仓库[见此](https://github.com/Yulliil/blog)，评论系统使用 [giscus](https://giscus.app)，logo 使用 [Inkscape](https://inkscape.org/) 制作。
 
 [^2]: 2026-06-11 之前使用的是 [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)。
 
